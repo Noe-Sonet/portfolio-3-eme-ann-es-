@@ -25,7 +25,7 @@ defineProps({
 
     <div class="card__body">
       <p class="card__kicker mono">
-        {{ project.moon }} · {{ project.context }}
+        {{ project.context }} · {{ project.period }} · {{ project.team }}
         <span v-if="project.featured" class="card__badge">Stage</span>
       </p>
       <h2 class="card__title">
@@ -37,7 +37,7 @@ defineProps({
         <li v-for="t in project.stack" :key="t" class="tag">{{ t }}</li>
       </ul>
 
-      <p class="card__more mono" aria-hidden="true">Explorer la lune →</p>
+      <p class="card__more mono" aria-hidden="true">Voir le projet →</p>
     </div>
   </article>
 </template>

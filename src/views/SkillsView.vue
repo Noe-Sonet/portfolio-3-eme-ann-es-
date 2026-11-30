@@ -2,7 +2,7 @@
 import { ref, computed } from 'vue'
 import PageHeader from '../components/PageHeader.vue'
 import NextDestination from '../components/NextDestination.vue'
-import { skills, softSkills, projects, projectById, planetById } from '../data/portfolio.js'
+import { skills, softSkills, otherSkills, languages, projects, projectById, planetById } from '../data/portfolio.js'
 
 const planet = planetById('arsenal')
 
@@ -51,6 +51,7 @@ const icons = {
   doc: 'M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z M14 3v6h6 M8 13h8 M8 17h5',
   rocket: 'M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2 M9 13l2 2 M14 4c3-1 6-1 6-1s0 3-1 6l-6 6-5-5z M15 9h.01',
   globe: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M3 12h18 M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z',
+  shield: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z M9 12l2 2 4-4',
 }
 </script>
 
@@ -59,7 +60,7 @@ const icons = {
     <div class="container">
       <PageHeader
         planet="arsenal"
-        lead="L'équipement de mon vaisseau. Pour chaque compétence, vous voyez dans quels projets je l'ai réellement utilisée : cliquez sur un projet pour l'ouvrir."
+        lead="Les langages, outils et qualités que j'ai mis en pratique. Pour chaque compétence, vous voyez dans quels projets je l'ai réellement utilisée : cliquez sur un projet pour l'ouvrir."
       />
 
       <!-- Filtre par projet -->
@@ -113,7 +114,7 @@ const icons = {
               <span class="module__id mono" aria-hidden="true">{{ m.module }}</span>
               <div>
                 <h3 :id="`mod-${i}`" class="module__title">{{ m.title }}</h3>
-                <p class="module__sub mono">Module {{ m.module }} · {{ m.subtitle }}</p>
+                <p class="module__sub mono">{{ m.subtitle }}</p>
               </div>
             </header>
 
@@ -142,8 +143,8 @@ const icons = {
       <section aria-labelledby="soft-title" class="block">
         <h2 id="soft-title" class="section-h">Compétences transversales</h2>
         <p class="block__lead">
-          Ce que l'on ne voit pas dans le code, mais qui fait avancer un projet. Elles viennent surtout de mon
-          stage, de la SAÉ en équipe… et du sport.
+          Ce que l'on ne voit pas dans le code, mais qui fait avancer un projet. Elles viennent de mon stage,
+          des projets en équipe à l'IUT, du sport et de mes étés sur les chantiers.
         </p>
         <ul class="softs">
           <li v-for="s in visibleSoft" :key="s.title" class="soft panel">
@@ -163,10 +164,33 @@ const icons = {
               >
                 <span class="dot" aria-hidden="true"></span>{{ projectById(id).short }}
               </RouterLink>
-              <span v-if="s.extra" class="chip chip--course">{{ s.extra }}</span>
+              <span v-for="e in s.extras" :key="e" class="chip chip--course">{{ e }}</span>
             </p>
           </li>
         </ul>
+      </section>
+
+      <!-- Autres compétences et langues (sans lien avec un projet du site) -->
+      <section v-if="!selected" aria-labelledby="other-title" class="block">
+        <h2 id="other-title" class="section-h">Autres compétences</h2>
+        <p class="block__lead">{{ otherSkills.lead }}</p>
+        <div class="others">
+          <div v-for="g in otherSkills.groups" :key="g.title" class="other panel">
+            <h3 class="other__title">{{ g.title }}</h3>
+            <ul class="tags">
+              <li v-for="s in g.items" :key="s" class="tag">{{ s }}</li>
+            </ul>
+          </div>
+          <div class="other panel">
+            <h3 class="other__title">Langues</h3>
+            <ul class="langs">
+              <li v-for="l in languages" :key="l.name">
+                <strong>{{ l.name }}</strong> <span class="tag">{{ l.level }}</span>
+                <span class="langs__detail">{{ l.detail }}</span>
+              </li>
+            </ul>
+          </div>
+        </div>
       </section>
 
       <NextDestination planet="arsenal" />
@@ -246,7 +270,7 @@ const icons = {
 /* Modules techniques */
 .modules {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: clamp(16px, 2.5vw, 22px);
   align-items: start;
 }
@@ -379,17 +403,55 @@ const icons = {
   margin: 0;
 }
 
+/* Autres compétences */
+.others {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.other {
+  padding: 20px;
+}
+.other__title {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+}
+.tags,
+.langs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.tag {
+  display: inline-block;
+  padding: 2px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font: 500 0.85rem/1.6 var(--font-mono);
+  color: var(--ink);
+}
+.langs__detail {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+}
+
 @media (max-width: 1050px) {
-  .modules {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .softs {
+  .softs,
+  .others {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 @media (max-width: 640px) {
   .modules,
-  .softs {
+  .softs,
+  .others {
     grid-template-columns: 1fr;
   }
   .filter {

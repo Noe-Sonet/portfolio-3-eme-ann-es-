@@ -12,7 +12,7 @@ const planet = planetById('projets')
     <div class="container">
       <PageHeader
         planet="projets"
-        lead="Chaque lune de cette planète est un projet que j'ai réalisé : le contexte, ce qu'il fait, les technologies utilisées et le résultat."
+        lead="Une sélection de projets que j'ai réalisés, dont mon stage de deuxième année. Pour chacun : le contexte, ce qu'il permet de faire, mon rôle et les technologies utilisées."
       />
 
       <ul class="projects">

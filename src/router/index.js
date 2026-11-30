@@ -1,7 +1,7 @@
 import { createRouter, createWebHashHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
 import { visit, unlock } from '../store/exploration.js'
-import { planetById, projects } from '../data/portfolio.js'
+import { planetById, projects, articles } from '../data/portfolio.js'
 
 // Historique « hash » (/#/projets) : fonctionne sur n'importe quel
 // hébergement statique (GitHub Pages, Netlify…) sans configuration,
@@ -34,16 +34,25 @@ const routes = [
     meta: { planet: 'arsenal' },
   },
   {
-    path: '/pilote',
-    name: 'pilot',
-    component: () => import('../views/PilotView.vue'),
+    path: '/centres-interet',
+    name: 'interests',
+    component: () => import('../views/InterestsView.vue'),
     meta: { planet: 'endurance' },
   },
+  // Ancienne adresse de la page : on redirige pour ne casser aucun lien
+  { path: '/pilote', redirect: '/centres-interet' },
   {
     path: '/veille',
     name: 'watch',
     component: () => import('../views/WatchView.vue'),
     meta: { planet: 'radar' },
+  },
+  {
+    path: '/veille/:id',
+    name: 'article',
+    component: () => import('../views/ArticleView.vue'),
+    meta: { planet: 'radar' },
+    beforeEnter: (to) => (articles.some((a) => a.id === to.params.id) ? true : { name: 'not-found' }),
   },
   {
     path: '/contact',
@@ -74,6 +83,9 @@ router.afterEach((to) => {
   if (to.name === 'project') {
     title = projects.find((p) => p.id === to.params.id)?.title ?? title
     unlock('lunes')
+  }
+  if (to.name === 'article') {
+    title = articles.find((a) => a.id === to.params.id)?.title ?? title
   }
   document.title = `${title} — Noé Sonet, développeur web junior`
   visit(to.meta.planet)

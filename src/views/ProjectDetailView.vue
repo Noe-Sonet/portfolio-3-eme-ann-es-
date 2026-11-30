@@ -13,15 +13,25 @@ const others = computed(() => projects.filter((p) => p.id !== route.params.id))
 <template>
   <div v-if="project" class="page" :style="{ '--accent': planet.color }">
     <div class="container">
-      <RouterLink to="/projets" class="back mono">← Retour à la Planète Projets</RouterLink>
+      <RouterLink to="/projets" class="back mono">← Retour aux projets</RouterLink>
 
+      <!-- §8 des consignes : texte clair pour tous → lien de démo juste dessous → partie technique -->
       <header class="pd__head">
         <p class="hud-label">
-          {{ project.moon }} · {{ project.context }}
+          {{ project.context }} · {{ project.period }} · {{ project.team }}
           <span v-if="project.featured" class="badge">Stage</span>
         </p>
         <h1 class="pd__title">{{ project.title }}</h1>
         <p class="pd__summary">{{ project.summary }}</p>
+
+        <div v-if="project.demo || project.repo" class="pd__links">
+          <a v-if="project.demo" class="btn btn--primary" :href="project.demo" target="_blank" rel="noopener">
+            {{ project.demoLabel || 'Voir le projet en ligne' }}<span class="sr-only"> (nouvel onglet)</span>
+          </a>
+          <a v-if="project.repo" class="btn btn--ghost" :href="project.repo" target="_blank" rel="noopener">
+            Voir le code sur GitHub<span class="sr-only"> (nouvel onglet)</span>
+          </a>
+        </div>
       </header>
 
       <div class="pd">
@@ -71,7 +81,7 @@ const others = computed(() => projects.filter((p) => p.id !== route.params.id))
           <h2 id="fiche" class="pd__side-title mono">Fiche technique</h2>
           <dl class="specs">
             <div><dt>Cadre</dt><dd>{{ project.context }}</dd></div>
-            <div><dt>Client</dt><dd>{{ project.client }}</dd></div>
+            <div><dt>Pour</dt><dd>{{ project.client }}</dd></div>
             <div><dt>Date</dt><dd>{{ project.period }}</dd></div>
             <div><dt>Équipe</dt><dd>{{ project.team }}</dd></div>
             <div><dt>Statut</dt><dd class="ok">{{ project.status }}</dd></div>
@@ -84,21 +94,11 @@ const others = computed(() => projects.filter((p) => p.id !== route.params.id))
           <p class="pd__skills-link">
             <RouterLink to="/competences">Toutes mes compétences →</RouterLink>
           </p>
-
-          <div class="pd__links">
-            <a v-if="project.demo" class="btn btn--primary" :href="project.demo" target="_blank" rel="noopener">
-              {{ project.demoLabel || 'Voir le projet en ligne' }}<span class="sr-only"> (nouvel onglet)</span>
-            </a>
-            <a v-if="project.repo" class="btn btn--ghost" :href="project.repo" target="_blank" rel="noopener">
-              Code sur GitHub<span class="sr-only"> (nouvel onglet)</span>
-            </a>
-            <p v-if="!project.demo && !project.repo" class="todo">Liens (démo / GitHub) à ajouter.</p>
-          </div>
         </aside>
       </div>
 
       <nav class="moons" aria-label="Autres projets">
-        <h2 class="pd__h2">Autres lunes à explorer</h2>
+        <h2 class="pd__h2">Autres projets</h2>
         <ul>
           <li v-for="o in others" :key="o.id">
             <RouterLink :to="`/projets/${o.id}`" class="moon panel">
@@ -253,12 +253,9 @@ const others = computed(() => projects.filter((p) => p.id !== route.params.id))
 }
 .pd__links {
   display: flex;
-  flex-direction: column;
-  gap: 10px;
+  flex-wrap: wrap;
+  gap: 12px;
   margin-top: 24px;
-}
-.pd__links .todo {
-  margin: 0;
 }
 
 .moons {

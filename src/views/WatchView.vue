@@ -17,10 +17,10 @@ function formatDate(iso) {
       <PageHeader
         planet="radar"
         title="Veille technologique"
-        lead="La station capte en continu les nouveautés du web. Voici les transmissions qui ont retenu mon attention, et ce que j'en retiens."
+        lead="Chaque semaine, je suis l'actualité du développement web. En ce moment, je m'intéresse surtout à l'IA et à la cybersécurité : voici les sujets qui m'ont marqué, et ce que j'en retiens pour mon travail."
       >
         <div class="sources">
-          <p class="sources__k mono">Fréquences écoutées</p>
+          <p class="sources__k mono">Mes sources</p>
           <ul class="tags">
             <li v-for="s in watchSources" :key="s" class="tag">{{ s }}</li>
           </ul>
@@ -35,15 +35,15 @@ function formatDate(iso) {
             </div>
             <div class="tx__body">
               <p class="tx__meta mono">
-                <span>Transmission {{ a.id.toUpperCase() }}</span>
-                <time :datetime="a.date">{{ formatDate(a.date) }}</time>
                 <span class="tx__tag">{{ a.tag }}</span>
+                <time :datetime="a.date">{{ formatDate(a.date) }}</time>
+                <span>Lecture : {{ a.readTime }}</span>
               </p>
               <h2 class="tx__title">
-                <a v-if="a.url" :href="a.url" class="tx__link">{{ a.title }}</a>
-                <template v-else>{{ a.title }}</template>
+                <RouterLink :to="`/veille/${a.id}`" class="tx__link">{{ a.title }}</RouterLink>
               </h2>
               <p class="tx__excerpt">{{ a.excerpt }}</p>
+              <p class="tx__more" aria-hidden="true">Lire l'article →</p>
             </div>
           </article>
         </li>
@@ -145,6 +145,20 @@ function formatDate(iso) {
 .tx__excerpt {
   margin: 0;
   color: var(--ink-soft);
+}
+.tx__more {
+  margin: 10px 0 0;
+  font-weight: 600;
+  color: var(--accent);
+}
+/* Toute la carte est cliquable (le lien du titre s'étend dessus) */
+.tx {
+  position: relative;
+}
+.tx__link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
 }
 
 @media (max-width: 520px) {

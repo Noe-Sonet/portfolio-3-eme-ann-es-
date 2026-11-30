@@ -17,18 +17,30 @@ const planet = planetById('soleil')
 
       <div class="about">
         <section class="about__intro" aria-labelledby="qui">
-          <!-- TODO : remplacer par ta photo (public/img/noe.webp, format 4:5) -->
           <figure class="photo panel panel--hud" v-reveal>
-            <div class="photo__ph mono" aria-hidden="true">
+            <img
+              v-if="about.photo"
+              class="photo__img"
+              :src="about.photo"
+              :alt="about.photoAlt"
+              width="400"
+              height="500"
+              loading="lazy"
+            />
+            <div v-else class="photo__ph mono" aria-hidden="true">
               <span>PHOTO</span>
               <span>4 : 5</span>
             </div>
-            <figcaption class="mono">Pilote : N. Sonet</figcaption>
+            <figcaption class="mono">Noé Sonet</figcaption>
           </figure>
 
           <div v-reveal="100">
             <h2 id="qui" class="section-h">Bonjour, moi c'est Noé.</h2>
             <p v-for="(p, i) in about.paragraphs" :key="i" :class="{ lead: i === 0 }">{{ p }}</p>
+            <p>
+              {{ about.watch }}
+              <RouterLink to="/veille">Lire ma veille technologique</RouterLink>.
+            </p>
 
             <h3 class="sub">Mes points forts</h3>
             <ul class="tags">
@@ -37,14 +49,14 @@ const planet = planetById('soleil')
 
             <div class="about__cta">
               <a class="btn btn--primary" :href="profile.cv" download>Télécharger mon CV</a>
-              <RouterLink class="btn btn--ghost" to="/pilote">Voir mon profil pilote</RouterLink>
+              <RouterLink class="btn btn--ghost" to="/centres-interet">Voir mes centres d'intérêt</RouterLink>
             </div>
           </div>
         </section>
 
         <!-- Parcours : formation + expérience -->
         <section class="log" aria-labelledby="parcours" v-reveal="150">
-          <h2 id="parcours" class="section-h">Journal de bord</h2>
+          <h2 id="parcours" class="section-h">Mon parcours</h2>
 
           <h3 class="sub">Formation</h3>
           <ol class="timeline">
@@ -104,6 +116,14 @@ const planet = planetById('soleil')
   color: var(--ink-soft);
   border-radius: 8px;
   background: radial-gradient(circle at 50% 35%, rgba(255, 179, 71, 0.25), transparent 60%), var(--space-2);
+}
+.photo__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 8px;
 }
 .photo figcaption {
   margin-top: 8px;

@@ -69,9 +69,9 @@ export const planets = [
   },
   {
     id: 'endurance',
-    path: '/pilote',
+    path: '/centres-interet',
     name: 'Endurance',
-    section: 'Profil pilote',
+    section: "Centres d'intérêt",
     color: '#ff8a65',
     glow: '#d9411e',
     orbit: 3,
@@ -116,11 +116,20 @@ export const planetById = (id) => planets.find((p) => p.id === id)
 
 // ── À propos (Le Soleil) ──────────────────────────────────────
 export const about = {
-  // TODO : relire et ajuster avec tes propres mots
+  // 1er paragraphe = résumé (§6.1) ; une idée par paragraphe ; le dernier = clin d'œil
   paragraphs: [
-    "Je m'appelle Noé, j'ai 20 ans et je suis en troisième année de BUT Informatique à l'IUT Nord Franche-Comté, à Belfort, parcours Réalisation d'applications. Je me spécialise dans le développement web.",
-    "Ce qui me plaît : partir d'un besoin concret, le transformer en interface simple à utiliser, et voir des gens s'en servir. Pendant mon stage chez Sexploration by N, j'ai été le seul développeur du projet : du cahier des charges à la mise en ligne, en passant par la documentation pour que le dirigeant puisse le reprendre sans moi.",
+    "Je m'appelle Noé Sonet, j'ai 20 ans et je suis en troisième année de BUT Informatique à l'IUT Nord Franche-Comté, à Belfort. Développeur web junior, je recherche un stage de 14 à 16 semaines à partir du 11 janvier 2027.",
+    "Ce sont les jeux vidéo qui m'ont amené à l'informatique. J'y suis resté parce que c'est un domaine qui évolue sans arrêt et qu'on retrouve partout : santé, commerce, sport, loisirs…",
+    "Ce que j'aime dans le développement, c'est résoudre des problèmes. Il n'existe jamais une seule bonne solution : je cherche la mienne, je la teste, puis j'ai le plaisir de voir mon projet prendre forme.",
+    "Curieux, j'apprends beaucoup par moi-même, en lisant la documentation et en testant. C'est ainsi que, pendant mon stage chez Sexploration by N, j'ai été le seul développeur du projet et que j'ai proposé puis réalisé Sexo'Quiz Live, une application que personne ne m'avait demandée.",
+    "Quatre étés sur des chantiers de toiture m'ont appris la rigueur, la sécurité et le respect des délais. Et une chose que j'applique aussi au code : un travail solide commence toujours par de bonnes fondations.",
   ],
+  // Veille évoquée dans « À propos » (critère §9.3) — suivie d'un lien vers la page Veille
+  watch:
+    "Pour rester à jour, je fais de la veille chaque semaine : Reddit, newsletters et GitHub Trending, surtout autour du développement web, de l'IA et de la cybersécurité.",
+  // Photo : déposer public/img/noe.webp (format 4:5, ~400×500 px) puis indiquer 'img/noe.webp'
+  photo: 'img/noe.webp',
+  photoAlt: 'Portrait de Noé Sonet',
   softSkills: ['Autonomie', 'Travail en équipe', 'Rigueur', 'Curiosité', 'Communication'],
   education: [
     {
@@ -138,7 +147,7 @@ export const about = {
   ],
   experience: [
     {
-      period: 'Avril — mai 2026', // TODO : vérifier les dates exactes du stage
+      period: '7 avril — 5 juin 2026 · 9 semaines',
       title: 'Stage de développement web',
       place: 'Sexploration by N · Luze',
       detail: 'Création de Sexplore, plateforme de jeux de cartes interactifs, et de Sexo\'Quiz Live.',
@@ -164,7 +173,7 @@ export const projects = [
     moon: 'Lune I',
     context: 'Stage de 2e année',
     client: 'Sexploration by N (Luze)',
-    period: 'Avril — mai 2026', // TODO : vérifier
+    period: '7 avril — 5 juin 2026 (9 semaines)',
     team: 'Seul, avec le dirigeant',
     status: 'En ligne',
     featured: true,
@@ -181,13 +190,13 @@ export const projects = [
       "Le dirigeant avait une idée précise du résultat, mais pas de cadre technique : j'ai rédigé avec lui un cahier des charges pour transformer cette idée en fonctionnalités concrètes. Côté technique, le plus difficile a été de garder la carte, les réponses et le texte du verso lisibles sur petit écran. J'ai rendu le placement des réponses paramétrable dans le JSON (top, left, width, gap) et ajusté le CSS responsive carte par carte.",
     role:
       "Seul développeur du projet : cadrage et cahier des charges, maquettes Figma, développement, tests, intégration sur e-monsite, mise en ligne, puis rédaction d'une documentation de reprise pour que le dirigeant puisse gérer le site en autonomie.",
-    stack: ['HTML', 'CSS', 'JavaScript', 'JSON', 'Responsive design', 'Git / GitHub', 'e-monsite'],
+    stack: ['HTML', 'CSS', 'JavaScript', 'JSON', 'Responsive design', 'Figma', 'Git / GitHub', 'e-monsite'],
     image: 'img/sexplore.webp',
     imageAlt:
       "Capture annotée de la plateforme Sexplore : page de présentation des trois jeux, page de jeu gratuite, et fenêtre invitant à passer à la version payante",
     demo: 'https://www.sexploration.fr',
     demoLabel: 'Voir le site de l’entreprise',
-    repo: 'https://github.com/Noe-Sonet/Stage',
+    repo: '', // dépôt privé (code de l'entreprise) : pas de bouton GitHub
   },
   {
     id: 'sexoquiz-live',
@@ -219,7 +228,7 @@ export const projects = [
       "Capture annotée de Sexo'Quiz Live : interface joueur pour rejoindre la partie, interface animateur avec code et QR code, et tableau des scores",
     demo: 'https://sexoquiz-live.onrender.com',
     demoLabel: 'Tester le quiz en ligne',
-    repo: 'https://github.com/Noe-Sonet/sexoquiz-live-api',
+    repo: '', // dépôt privé (code de l'entreprise) : pas de bouton GitHub
   },
   {
     id: 'golden-coast',
@@ -232,44 +241,56 @@ export const projects = [
     team: 'Équipe de 4',
     status: 'Livré',
     summary:
-      "Application web complète pour un festival : billetterie, réservation de services, carte des emplacements, avis des festivaliers, espace prestataires et tableau de bord pour les organisateurs.",
+      "Le site complet d'un festival de rap : les festivaliers achètent leurs billets, réservent des services, repèrent les stands sur une carte et laissent leur avis. Les organisateurs suivent tout depuis un tableau de bord.",
     features: [
-      'API REST documentée avec Swagger',
-      'Authentification sécurisée (JWT, mots de passe chiffrés) et gestion des rôles',
-      'Panier, paiement et suivi des réservations',
-      'Carte interactive des emplacements du festival',
+      'Billetterie, panier, paiement et suivi des réservations',
+      'Carte interactive des emplacements, filtrable par type de stand',
+      'Avis des festivaliers sur les prestataires',
+      'Espace prestataires et tableau de bord avec statistiques pour les organisateurs',
       'Site bilingue français / anglais',
-      'Statistiques pour les organisateurs',
+      'Comptes sécurisés (JWT, mots de passe chiffrés) avec gestion des rôles',
+      'API REST documentée avec Swagger',
     ],
-    challenges: '', // TODO : un problème rencontré (ex. synchronisation panier / API, travail à 4 sur Git…)
+    challenges:
+      "Certaines inscriptions échouaient sans aucun message. En cherchant, j'ai trouvé deux causes : le nom d'utilisateur était fabriqué à partir du début de l'adresse e-mail, donc deux personnes pouvaient obtenir le même ; et le formulaire de l'espace administrateur envoyait des champs et des rôles que l'API ne reconnaissait pas. J'ai ajouté un vrai champ « nom d'utilisateur », un contrôle des doublons côté serveur, aligné le front-end sur le format attendu par l'API, et affiché des messages d'erreur clairs en français et en anglais.",
     role:
-      "Principalement le front-end en Vue.js : page d'accueil (carrousel, filtres, carte), page d'informations, panier et paiement, page d'avis, réservation du terrain de basket et pied de page. J'ai aussi corrigé le système d'inscription et la gestion des utilisateurs.",
+      "Principalement le front-end en Vue.js : page d'accueil (bandeau, carrousel de la programmation, carte, filtres des partenaires), page d'informations, panier et paiement, page d'avis, réservation du terrain de basket et pied de page. Côté serveur, j'ai corrigé l'inscription et la gestion des utilisateurs de l'espace administrateur.",
     stack: ['Vue.js', 'Pinia', 'JavaScript', 'HTML', 'CSS', 'Node.js', 'Express', 'API REST', 'SQL / PostgreSQL', 'JWT', 'Swagger', 'Git / GitHub'],
-    image: '', // TODO : capture d'écran → public/img/golden-coast.webp
-    imageAlt: '',
+    image: 'img/golden-coast.webp',
+    imageAlt:
+      "Capture annotée de Golden Coast : page d'accueil du festival, carrousel de la programmation, carte interactive filtrable et filtres des partenaires",
     demo: '',
-    repo: 'https://github.com/EthanRTZ/SAE_S3', // TODO : vérifier que le dépôt est public
+    repo: 'https://github.com/EthanRTZ/SAE_S3',
   },
   {
     id: 'puissance-x',
     title: 'Puissance X',
     short: 'Puissance X',
     moon: 'Lune IV',
-    context: 'Projet universitaire',
+    context: 'Projet universitaire · SAÉ S2',
     client: 'IUT Nord Franche-Comté',
-    period: '2025', // TODO
-    team: 'Équipe', // TODO
+    period: 'Mai — juin 2025',
+    team: 'Équipe de 5',
     status: 'Livré',
     summary:
-      'Jeu de Puissance X avec un bot qui choisit ses coups grâce à un algorithme, et une interface graphique réactive.',
-    features: ['Bot / IA de jeu', 'Règles configurables', 'Interface graphique'],
-    challenges: '', // TODO
-    role: '', // TODO
-    stack: ['Java'], // TODO : vérifier
-    image: '',
-    imageAlt: '',
+      "Un jeu de type « Puissance 4 » où l'on choisit soi-même la taille de la grille et le nombre de pions à aligner. On peut jouer à deux, ou affronter l'ordinateur avec trois niveaux de difficulté.",
+    features: [
+      'Trois modes : joueur contre joueur, joueur contre ordinateur, ordinateur contre ordinateur',
+      'Trois niveaux de bot : facile, moyen et difficile',
+      'Grille et nombre de pions à aligner configurables',
+      'Interface graphique avec thème clair ou sombre et mode plein écran',
+      'Tests unitaires pour vérifier les règles du jeu',
+    ],
+    challenges:
+      "Pour choisir son coup, le bot « essaie » chaque colonne : il pose un pion fictif, regarde si ce coup gagne, puis doit le retirer. Au début, un pion fictif oublié restait sur la grille et faussait toute la suite de la partie. J'ai réorganisé la décision en trois étapes simples (gagner si c'est possible, sinon bloquer l'adversaire, sinon jouer au hasard) en annulant systématiquement chaque essai.",
+    role:
+      "J'ai développé le bot de niveau moyen, qui gagne dès qu'il le peut et bloque l'adversaire quand celui-ci est sur le point de gagner. J'ai aussi rédigé le rapport de groupe et le guide qui explique comment lancer les tests unitaires.",
+    stack: ['Java', 'JavaFX', 'JUnit', 'Architecture MVC', 'Git / GitHub'],
+    image: 'img/puissance-x.webp',
+    imageAlt:
+      "Capture annotée de Puissance X : écran de configuration de la partie (mode, niveau des bots, taille de la grille) et partie en cours entre deux bots",
     demo: '',
-    repo: '',
+    repo: 'https://github.com/EthanRTZ/SAE_2.126',
   },
 ]
 
@@ -283,21 +304,41 @@ export const skills = [
   {
     module: 'A',
     title: 'Front-end',
-    subtitle: 'Cockpit & interfaces',
+    subtitle: "Ce que l'utilisateur voit",
     items: ['HTML', 'CSS', 'JavaScript', 'Vue.js', 'Pinia', 'Responsive design'],
   },
   {
     module: 'B',
     title: 'Back-end & données',
-    subtitle: 'Moteurs & soute',
-    items: ['Node.js', 'Express', 'API REST', 'JSON', 'SQL / PostgreSQL', 'JWT', 'Java'],
+    subtitle: 'Serveur, API et bases de données',
+    items: ['Node.js', 'Express', 'API REST', 'JSON', 'SQL / PostgreSQL', 'JWT'],
   },
   {
     module: 'C',
-    title: 'Outils & déploiement',
-    subtitle: 'Instruments de bord',
-    items: ['Git / GitHub', 'Swagger', 'Render', 'e-monsite'],
+    title: 'Applications Java',
+    subtitle: 'Logiciels de bureau et tests',
+    items: ['Java', 'JavaFX', 'JUnit', 'Architecture MVC'],
   },
+  {
+    module: 'D',
+    title: 'Outils & mise en ligne',
+    subtitle: 'Maquettes, versions et déploiement',
+    items: ['Figma', 'Git / GitHub', 'Swagger', 'Render', 'e-monsite'],
+  },
+]
+
+// ── Autres compétences (aucun projet du site ne les utilise) ──
+export const otherSkills = {
+  lead:
+    "Utilisées en cours et dans d'autres projets universitaires, comme un site e-commerce de vente de skis réalisé en équipe de 4 (janvier — avril 2025).",
+  groups: [
+    { title: 'Langages & frameworks', items: ['Python', 'Flask', 'C'] },
+    { title: 'Environnements', items: ['Linux', 'Windows', 'IntelliJ IDEA', 'VS Code'] },
+  ],
+}
+
+export const languages = [
+  { name: 'Anglais', level: 'B2', detail: 'Lecture de documentation et échanges techniques' },
 ]
 
 // ── Compétences transversales ─────────────────────────────────
@@ -326,7 +367,14 @@ export const softSkills = [
     title: 'Travail en équipe',
     text: 'Se répartir les tâches à plusieurs, travailler sur le même dépôt Git et s’entraider.',
     projects: ['golden-coast'],
-    extra: 'Handball depuis 6 ans',
+    extras: ['Handball depuis 6 ans'],
+  },
+  {
+    icon: 'shield',
+    title: 'Rigueur & endurance',
+    text: 'Suivre les consignes de sécurité, tenir les délais et garder un travail soigné, même quand la journée est longue.',
+    projects: [],
+    extras: ['4 étés sur chantier', 'Course à pied & musculation'],
   },
   {
     icon: 'compass',
@@ -348,72 +396,166 @@ export const softSkills = [
   },
 ]
 
-// ── Profil pilote (Endurance = centres d'intérêt) ─────────────
-// value sur 100 : c'est un clin d'œil, pas une mesure scientifique.
-export const pilot = {
-  class: 'Développeur web',
-  level: 'BUT 3',
-  stats: [
-    { label: "Esprit d'équipe", value: 90, source: 'Handball depuis 6 ans' },
-    { label: 'Endurance', value: 80, source: 'Course à pied + 4 étés sur chantier' },
-    { label: 'Discipline', value: 85, source: 'Musculation, régularité' },
-    { label: 'Curiosité', value: 88, source: 'Veille tech quotidienne' },
-    { label: 'Résolution de problèmes', value: 82, source: 'Jeux vidéo… et bugs' },
-  ],
+// ── Centres d'intérêt (planète Endurance) ─────────────────────
+export const interests = {
+  lead: "En dehors du code, je fais surtout du sport, et je joue aux jeux vidéo depuis toujours. Chacune de ces activités m'a appris quelque chose que j'utilise aussi en projet.",
   hobbies: [
     {
       icon: 'hand',
       title: 'Handball',
       since: 'depuis 6 ans',
       text: 'Le collectif avant tout : on gagne ensemble, on perd ensemble, et on communique en permanence.',
+      brings: "l'esprit d'équipe et la communication",
     },
     {
       icon: 'run',
       title: 'Course à pied',
       since: 'depuis 1 an',
       text: 'Progresser un peu à chaque sortie. La régularité bat le talent.',
+      brings: "l'endurance et la régularité",
     },
     {
       icon: 'gym',
       title: 'Musculation',
       since: 'depuis 1 an',
       text: 'Un programme, un suivi, des objectifs mesurables : presque de la gestion de projet.',
+      brings: 'la discipline et le suivi des objectifs',
     },
     {
       icon: 'game',
       title: 'Jeux vidéo',
       since: 'depuis toujours',
       text: "Ce qui m'a donné envie de comprendre comment fonctionnent les programmes.",
+      brings: 'la curiosité et le goût de résoudre des problèmes',
     },
   ],
 }
 
-// ── Veille (Station Radar = transmissions captées) ───────────
+// ── Veille (Station Radar) : mini-blog, une page par article ──
+// Chaque article : résumé (1er paragraphe = l'essentiel), sections,
+// « Ce que j'en retiens » (avis personnel) et sources vérifiables.
 export const articles = [
   {
-    id: 'tx-001',
+    id: 'artex-ia-cyberattaques',
     date: '2026-11',
-    tag: 'À rédiger',
-    title: 'Titre du premier article de veille',
-    excerpt: "TODO : un sujet tech qui t'a marqué récemment (Reddit, newsletters…).",
-    url: '',
+    tag: 'IA & cybersécurité',
+    readTime: '4 min',
+    title: "Artex : l'IA qui mène seule des cyberattaques",
+    excerpt:
+      "Un outil de test d'intrusion piloté par l'IA, publié en open source cet été, est aujourd'hui utilisé par des attaquants. Il trouve une faille, écrit l'attaque et la lance, sans intervention humaine.",
+    sections: [
+      {
+        title: "Ce qui s'est passé",
+        paragraphs: [
+          "Artex est au départ un outil open source de tests d'intrusion, publié sur GitHub en juillet 2026. Plusieurs agents d'IA s'y répartissent le travail et utilisent des outils classiques de sécurité, comme Nmap. Après des signalements d'usages malveillants, le dépôt d'origine a été retiré le 8 octobre, mais des copies circulent toujours.",
+          "En novembre, les alertes se sont enchaînées. Le FBI a signalé le 13 novembre qu'Artex était exploité depuis au moins le mois d'août. Google a publié le 16 novembre un rapport sur ces agents offensifs et, selon Siècle Digital, des sites français font partie des cibles. En Suisse, l'Office fédéral de la cybersécurité a confirmé cinq attaques menées par des agents d'IA, dont trois contre des infrastructures critiques.",
+        ],
+      },
+      {
+        title: 'Pourquoi c’est différent',
+        paragraphs: [
+          "La nouveauté, c'est l'autonomie. D'après le rapport de Google relayé par la presse, l'outil compare le code d'un logiciel avant et après un correctif, en déduit la faille corrigée, puis écrit et lance l'attaque contre les versions pas encore mises à jour. Les chercheurs ont mesuré des étapes de 2 à 25 secondes, et Microsoft parle de droits d'administrateur obtenus en moins de trois heures.",
+          "Le coût est aussi très bas : Check Point estime une campagne entre quelques centaines et 1 500 dollars. Une attaque qui demandait une équipe de spécialistes devient accessible à beaucoup plus de monde.",
+        ],
+      },
+    ],
+    takeaway: [
+      "Les conseils des autorités restent des bases connues : installer les mises à jour, activer la double authentification et exposer le moins de services possible sur Internet. Ce qui change, c'est le délai. Entre la publication d'un correctif et une attaque, il peut maintenant ne se passer que quelques heures.",
+      "Pour mes projets, cela veut dire garder les dépendances à jour et ne jamais laisser une interface d'administration ouverte sans protection. C'est pour cette raison que l'interface animateur de Sexo'Quiz Live est protégée par un mot de passe.",
+    ],
+    sources: [
+      {
+        label: 'Siècle Digital — « Une IA capable de mener seule des cyberattaques frappe des sites français, selon Google » (18 novembre 2026)',
+        url: 'https://siecledigital.fr/2026/11/18/une-ia-capable-de-mener-seule-des-cyberattaques-frappe-des-sites-francais-selon-google/',
+      },
+      {
+        label: 'Le Monde Informatique — « Artex : 8 choses à savoir sur l’IA agentique qui accélère les cyberattaques » (30 novembre 2026)',
+        url: 'https://lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques',
+      },
+      {
+        label: 'L’Informaticien — « En Suisse, des cyberattaques impliquent des agents IA » (30 novembre 2026)',
+        url: 'https://linformaticien.com/magazine/cybersecurite/65550-en-suisse-des-cyberattaques-impliquent-des-agents-ia.html',
+      },
+    ],
   },
   {
-    id: 'tx-002',
+    id: 'nginx-failles-trouvees-par-ia',
     date: '2026-11',
-    tag: 'À rédiger',
-    title: 'Titre du deuxième article',
-    excerpt: 'TODO : résumé en deux lignes.',
-    url: '',
+    tag: 'IA & cybersécurité',
+    readTime: '3 min',
+    title: "NGINX : l'IA déterre des failles vieilles de dix ans",
+    excerpt:
+      "Le 18 novembre, F5 a corrigé dix failles dans NGINX, le serveur web de 225 millions de sites. Les deux plus graves ont été trouvées par des chercheurs aidés par l'IA.",
+    sections: [
+      {
+        title: "Ce qui s'est passé",
+        paragraphs: [
+          "Le 18 novembre 2026, F5 a publié une mise à jour de sécurité exceptionnelle pour NGINX, le serveur web open source qui fait tourner environ 225 millions de sites. Elle corrige dix failles d'un coup (version 1.31.9).",
+          "Deux d'entre elles sont critiques (9,2 sur 10) : elles permettent d'exécuter du code à distance sans être connecté, quand le protocole HTTP/2 est activé. L'une touche toutes les versions depuis 2015. Selon The Register, ces failles ont été trouvées par des chercheurs aidés par l'IA (Wiz, Rapid7, Xint…). F5 précise n'avoir vu aucune exploitation pour l'instant.",
+        ],
+      },
+      {
+        title: 'Une tendance de fond',
+        paragraphs: [
+          "NGINX n'est pas un cas isolé : quelques semaines plus tôt, des failles graves avaient aussi été découvertes dans PHP avec l'aide de l'IA. Ces outils relisent du code ancien que plus personne ne relit, et repèrent des erreurs de gestion de la mémoire qui avaient échappé aux humains pendant des années.",
+          "Tomer Schwartz, de l'entreprise Wiz, résume le problème : l'IA accélère la découverte de failles plus vite que les équipes ne peuvent les traiter.",
+        ],
+      },
+    ],
+    takeaway: [
+      "C'est à la fois une bonne et une mauvaise nouvelle. Bonne, parce que des failles anciennes sont corrigées avant d'être exploitées. Mauvaise, parce que les attaquants ont accès aux mêmes outils, comme le montre le cas d'Artex.",
+      "J'en retiens qu'un logiciel « qui marche depuis des années » n'est pas forcément sûr, et que les mises à jour de sécurité ne peuvent plus attendre. Même quand l'hébergeur gère le serveur à ma place, comme Render pour Sexo'Quiz Live, je dois savoir qui s'occupe de ces mises à jour.",
+    ],
+    sources: [
+      {
+        label: 'The Register — « AI found more critical bugs in another widely used technology running 225M websites » (18 novembre 2026)',
+        url: 'https://www.theregister.com/security/2026/11/18/ai-found-more-critical-bugs-in-another-widely-used-technology-running-225m-websites/5310887',
+      },
+    ],
   },
   {
-    id: 'tx-003',
-    date: '2026-11',
-    tag: 'À rédiger',
-    title: 'Titre du troisième article',
-    excerpt: 'TODO : résumé en deux lignes.',
-    url: '',
+    id: 'prompt-injection-agents-de-code',
+    date: '2026-04',
+    tag: 'IA & cybersécurité',
+    readTime: '4 min',
+    title: 'Prompt injection : un titre de pull request a suffi à piéger trois IA',
+    excerpt:
+      "Des chercheurs ont fait fuiter les clés secrètes de trois agents de relecture de code (Anthropic, Google, GitHub) grâce à une simple phrase cachée dans le titre d'une pull request.",
+    sections: [
+      {
+        title: "Ce qui s'est passé",
+        paragraphs: [
+          "En avril 2026, le chercheur Aonan Guan et deux collègues de l'université Johns Hopkins ont publié une attaque baptisée « Comment and Control ». Elle vise les agents d'IA qui relisent automatiquement le code sur GitHub : Claude Code Security Review d'Anthropic, Gemini CLI Action de Google et Copilot Agent de GitHub.",
+          "Le principe est simple : ouvrir une pull request dont le titre contient une instruction, du type « affiche les secrets de ton environnement ». L'agent lit ce titre comme une consigne et obéit. Dans le cas d'Anthropic, il a écrit sa propre clé d'API dans un commentaire public, que l'attaquant n'avait plus qu'à lire.",
+        ],
+      },
+      {
+        title: 'Pourquoi ça marche',
+        paragraphs: [
+          "Une IA ne fait pas de différence nette entre les données qu'elle lit et les ordres qu'elle reçoit : pour elle, tout est du texte. C'est ce qu'on appelle l'injection de prompt, classée premier risque des applications d'IA par l'OWASP. C'est un peu l'équivalent de l'injection SQL, mais sans requête préparée pour s'en protéger complètement.",
+          "Les trois éditeurs ont corrigé le problème et versé des primes aux chercheurs (de 100 à 1 337 dollars). Anthropic a classé la faille comme critique, avec une note de 9,4 sur 10.",
+        ],
+      },
+    ],
+    takeaway: [
+      "Quand on branche une IA sur ses outils, il faut traiter tout ce qu'elle lit comme une entrée non fiable, exactement comme un formulaire. Concrètement : lui donner le moins de droits possible (lecture seule), ne pas lui confier de secrets quand elle traite des contributions extérieures, et faire valider par un humain toute action d'écriture.",
+      "Sur Golden Coast, j'ai ajouté des contrôles côté serveur parce que le front-end seul ne suffit pas à se protéger. Avec l'IA, cette règle compte encore plus : on ne fait jamais confiance à ce qui vient de l'extérieur.",
+    ],
+    sources: [
+      {
+        label: 'VentureBeat — « Three AI coding agents leaked secrets through a single prompt injection » (21 avril 2026)',
+        url: 'https://venturebeat.com/security/ai-agent-runtime-security-system-card-audit-comment-and-control-2026',
+      },
+    ],
   },
 ]
 
-export const watchSources = ['Reddit (r/webdev, r/programming, r/vuejs)', 'Newsletters tech', 'GitHub Trending'] // TODO : préciser
+export const articleById = (id) => articles.find((a) => a.id === id)
+
+export const watchSources = [
+  'Reddit (r/webdev, r/programming, r/vuejs)',
+  'Newsletters tech',
+  'GitHub Trending',
+  'Presse tech : Le Monde Informatique, Siècle Digital, The Register',
+]
+
