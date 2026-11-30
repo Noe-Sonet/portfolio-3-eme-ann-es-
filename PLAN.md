@@ -32,14 +32,14 @@ git checkout sections-3-a-5
 npm install
 npm run dev        # → http://localhost:5173
 ```
-- Les consignes `Portfolio – book à créer.pdf` et le CV ne sont PAS dans le dépôt : les copier à côté du dossier
-  (le CV va dans `public/cv/CV_Noe_Sonet.pdf`, ignoré par Git volontairement).
+- Les consignes sont dans le dépôt : `docs/Portfolio – book à créer.pdf` (hors de `public/`, donc pas mis en ligne).
+- Le CV n'est PAS dans le dépôt : le copier dans `public/cv/CV_Noe_Sonet.pdf` (ignoré par Git volontairement).
 - Tout le texte du site est dans `src/data/portfolio.js`.
 - Rendu Moodle : **lundi 1/12 à 23h59** → il reste les sections 6 à 9 (hébergement en dernier). Si le temps manque,
   prioriser : 6 (Contact, obligatoire) → 9 (hébergement + dépôt du lien) → 8 (CV) → 7 (style).
 
 Méthode de travail : une section à la fois ; à la fin de chaque section, proposer la suivante.
-Consignes de référence : `../Portfolio – book à créer.pdf` (à respecter à la lettre).
+Consignes de référence : `docs/Portfolio – book à créer.pdf` (à respecter à la lettre).
 Outils temporaires (JDK, JavaFX, PostgreSQL portables, scripts de capture) : dossier scratchpad de la session, peut avoir été effacé.
 
 ## Section 1 — À propos ✅
