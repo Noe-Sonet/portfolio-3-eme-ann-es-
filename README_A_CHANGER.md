@@ -7,23 +7,10 @@ Revue faite le 1/12 en relisant `docs/Portfolio – book à créer.pdf` et tout 
 
 ## 1. À faire avant 23h59
 
-### ☐ 1.1 Remettre le site en ligne (c'est toi qui dois pousser)
-La build est faite (`index-C5lGm-uJ.js`) et déjà copiée dans un clone du dépôt Pages, mais Claude n'a pas eu le droit de pousser. Le plus simple :
+### ✅ 1.1 Remettre le site en ligne
+Fait le 1/12 au soir : build poussée sur `noe-sonet.github.io` (commit `6ee5e3b`, le site sert `index-C5lGm-uJ.js`) et branche `sections-3-a-5` poussée. Vérifié en ligne : nouveaux textes et libellé « Localisation » présents.
 
-```bash
-npm run build
-git clone https://github.com/Noe-Sonet/noe-sonet.github.io.git pages
-cd pages
-git rm -rq assets cv img index.html favicon.svg
-cp -r ../dist/. .
-git add -A
-git commit -m "Textes reformulés, veille relue, libellé Localisation"
-git push
-```
-
-Puis attendre 1 à 2 minutes et vérifier https://noe-sonet.github.io/#/veille (le site doit servir `index-C5lGm-uJ.js`).
-
-Pousser aussi le dépôt du portfolio : `git push` sur la branche `sections-3-a-5`.
+Après une prochaine modification : `npm run build`, copier `dist/` dans un clone de `Noe-Sonet/noe-sonet.github.io` (garder `.nojekyll`), commit, push.
 
 ### ✅ 1.2 Les 3 articles de veille (§9.1)
 - Les deux nuances ont été vérifiées dans les sources :
