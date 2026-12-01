@@ -13,11 +13,11 @@
 | 6 | Contact — Formspree, LinkedIn, profil GitHub et README | ✅ fait |
 | 9 | Hébergement, nom de domaine, PageSpeed, dépôt Moodle | ✅ fait — PageSpeed 99–100, lien déposé sur Moodle |
 | 8 | CV — fautes, style du site, lien vers le portfolio | ✅ fait (style du site : non, facultatif « dans l'idéal » §7.5) |
-| 7 | Style et ergonomie — liens soulignés, libellés, polices, lazy load, orthographe | ⏳ suivante |
+| 7 | Style et ergonomie — liens soulignés, libellés, polices, lazy load, orthographe | ✅ fait (relecture orthographe par Noé) |
 
 ## ▶ Reprendre ici (nouvelle session)
 Dernière session : 1/12 (jour du rendu) — sections 6 et 9 faites. **Site en ligne : https://noe-sonet.github.io/**
-**Prochaine étape : section 7 (style). PageSpeed : 99–100 partout (mesuré par Noé). Lien déposé sur Moodle par Noé le 1/12.**
+**Les 9 sections sont faites.** Restent à Noé : relire les textes (orthographe) et reformuler les articles de veille avec ses mots (§9.1).
 
 ### Mettre à jour le site en ligne
 Le site est servi par le dépôt `Noe-Sonet/noe-sonet.github.io` (GitHub Pages, branche `main`, contenu de `dist/` + `.nojekyll`).
@@ -93,14 +93,18 @@ Outils temporaires (JDK, JavaFX, PostgreSQL portables, scripts de capture) : dos
 - Faits vérifiés sur les articles sources (Siècle Digital, Le Monde Informatique, L'Informaticien, The Register, VentureBeat) ; rapports officiels (FBI, Google, OFCS) cités via la presse, non lus directement
 - Page Veille : intro réécrite, « Fréquences écoutées » → « Mes sources », cartes cliquables ; À propos mentionne l'IA et la cybersécurité
 
-## À traiter en section 7 (style)
-- Typographie française : espace insécable avant « : » (un « : » se retrouve en début de ligne dans les articles)
-- Vérifier le rendu à 360–390 px dans les outils du navigateur (Chrome headless ne descend pas sous ~500 px, capture non fiable)
-- Le toast « Succès débloqué » recouvre la fiche technique pendant quelques secondes (§9.2)
-
 ## À traiter en section 8 (CV)
 - Le CV décrit Golden Coast avec « Java, MongoDB » alors que le site (vérifié sur les commits) dit Node.js / Express / PostgreSQL → corriger le CV
 - Le CV doit lister les mêmes compétences que le site (JavaFX, JUnit, Node.js, Express…)
 - Corrections : Golden Coast (Vue.js, Pinia, Node.js, Express, PostgreSQL, JWT, Swagger au lieu de Java / MongoDB), compétences alignées sur le site, Sexo'Quiz Live ajouté au stage avec ses dates, contexte (cadre · équipe · dates) et rôle sur chaque projet
 - Fautes : « COMPÉTENCES Transversal », « en deuxième années », « 13 Septembre », « SIN ( Systèmes », « GoldenCoast » ; titre « Projets universitaires et personnels » → « Expériences et projets » (l'emploi saisonnier n'est pas un projet)
 - Toujours sur le CV public : téléphone et date de naissance (choix de Noé)
+
+## Section 7 — Style et ergonomie ✅
+- Liens dans le texte toujours soulignés (`main p a`, `main li > a` sans classe) ; boutons, menu et cartes sans soulignement (§6.2)
+- 78 espaces insécables ajoutés avant « : ; ! ? » et dans les guillemets (textes de `portfolio.js` et des templates)
+- Accueil mobile : « À PROPOS » ne déborde plus du soleil, anneau et station ne sortent plus des cartes
+- Toast « Succès débloqué » : plus étroit, 3,5 s au lieu de 5 s ; texte « Base Contact » → « page Contact »
+- Photo À propos chargée en priorité (au-dessus de la ligne de flottaison) ; captures de projets en lazy load
+- Vérifié sur 375 px (capture via une iframe : Chrome headless ne descend pas sous ~500 px) et au clavier (lien « Aller au contenu », menu aria)
+- Gardé volontairement (choix esthétique, §9.2) : petits titres « Orbite 1 · Planète Projets », « Envoyer un signal »… le menu, lui, reste explicite
