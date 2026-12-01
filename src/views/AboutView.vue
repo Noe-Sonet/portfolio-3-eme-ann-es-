@@ -12,7 +12,7 @@ const planet = planetById('soleil')
       <PageHeader
         planet="soleil"
         title="À propos"
-        lead="Le centre de mon système : qui je suis, ce que j'aime construire et le chemin parcouru jusqu'ici."
+        lead="Le centre de mon système : qui je suis et mon parcours."
       />
 
       <div class="about">

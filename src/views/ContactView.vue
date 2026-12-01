@@ -84,7 +84,7 @@ async function submit() {
               </a>
             </li>
             <li>
-              <span class="mono">Secteur</span>
+              <span class="mono">Localisation</span>
               <span>{{ profile.location }}</span>
             </li>
           </ul>

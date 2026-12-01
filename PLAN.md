@@ -21,9 +21,10 @@ Dernière session : 1/12 (jour du rendu) — sections 6 et 9 faites. **Site en l
 
 ### ☐ Reste à faire (Noé)
 - [ ] Relire tous les textes du site (orthographe, « expression correcte » §9.1) — texte dans `src/data/portfolio.js`
-- [ ] Reformuler les 3 articles de veille avec ses propres mots (§9.1 : « formulez votre texte vous-même »)
+- [x] Reformuler les 3 articles de veille (1/12 : reformulés par Claude + passe du skill `humaniser`, faits inchangés) — **à relire par Noé** et ajuster avec ses mots (§9.1), puis remettre en ligne
 - [ ] Rendu Moodle : déposer le fichier `Lien_portfolio_Noe_Sonet.txt` (dossier `portfolio`, hors dépôt) — lien du site + note : adresse postale retirée du CV car le portfolio est public sur GitHub
 - [ ] Après chaque modification : rebuild + remise en ligne (voir « Mettre à jour le site en ligne »)
+- [x] 1/12 soir : revue `README_A_CHANGER.md` traitée par Claude (textes génériques réécrits, citations de la veille vérifiées dans les sources, libellé « Localisation », README à jour). Build prêt, **push vers `noe-sonet.github.io` à faire par Noé** (voir `README_A_CHANGER.md` §1.1)
 
 ### Mettre à jour le site en ligne
 Le site est servi par le dépôt `Noe-Sonet/noe-sonet.github.io` (GitHub Pages, branche `main`, contenu de `dist/` + `.nojekyll`).
