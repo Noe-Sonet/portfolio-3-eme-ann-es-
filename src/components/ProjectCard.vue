@@ -16,10 +16,6 @@ defineProps({
         width="1280"
         height="960"
       />
-      <div v-else class="card__ph" aria-hidden="true">
-        <span class="card__moon"></span>
-        <span class="mono">Capture à venir</span>
-      </div>
       <span class="card__status mono">{{ project.status }}</span>
     </div>
 
@@ -71,28 +67,6 @@ defineProps({
   height: 100%;
   object-fit: cover;
   object-position: top;
-}
-.card__ph {
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  font-size: 0.78rem;
-  color: var(--ink-soft);
-  background: radial-gradient(ellipse at 50% 120%, color-mix(in srgb, var(--accent) 25%, transparent), transparent 70%);
-}
-.card__moon {
-  width: 56px;
-  height: 56px;
-  border-radius: 50%;
-  background:
-    radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.5), transparent 30%),
-    radial-gradient(circle at 65% 60%, rgba(0, 0, 0, 0.25) 0 10%, transparent 11%),
-    radial-gradient(circle at 35% 70%, rgba(0, 0, 0, 0.2) 0 7%, transparent 8%),
-    radial-gradient(circle, #d7d9e8, #7c80a0);
-  box-shadow: inset -8px -8px 14px rgba(0, 0, 0, 0.5), 0 0 24px -6px #c6c9ff;
 }
 .card__status {
   position: absolute;

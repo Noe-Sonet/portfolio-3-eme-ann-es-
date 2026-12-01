@@ -44,7 +44,6 @@ const others = computed(() => projects.filter((p) => p.id !== route.params.id))
               width="1280"
               height="960"
             />
-            <div v-else class="pd__ph mono" aria-hidden="true">Capture d'écran à venir</div>
           </figure>
 
           <section v-if="project.features?.length" class="pd__block" aria-labelledby="fonc">
@@ -56,14 +55,12 @@ const others = computed(() => projects.filter((p) => p.id !== route.params.id))
 
           <section class="pd__block" aria-labelledby="defis">
             <h2 id="defis" class="pd__h2">Défis rencontrés &amp; solutions</h2>
-            <p v-if="project.challenges">{{ project.challenges }}</p>
-            <p v-else class="todo">À compléter : un problème concret rencontré et comment tu l'as résolu.</p>
+            <p>{{ project.challenges }}</p>
           </section>
 
           <section class="pd__block" aria-labelledby="role">
             <h2 id="role" class="pd__h2">Mon rôle</h2>
-            <p v-if="project.role">{{ project.role }}</p>
-            <p v-else class="todo">À compléter : ce que tu as fait personnellement.</p>
+            <p>{{ project.role }}</p>
           </section>
 
           <section v-if="soft.length" class="pd__block" aria-labelledby="transv">
@@ -160,14 +157,6 @@ const others = computed(() => projects.filter((p) => p.id !== route.params.id))
   width: 100%;
   height: auto;
 }
-.pd__ph {
-  aspect-ratio: 16 / 9;
-  display: grid;
-  place-items: center;
-  color: var(--ink-soft);
-  font-size: 0.85rem;
-  background: radial-gradient(ellipse at 50% 120%, color-mix(in srgb, var(--accent) 25%, transparent), transparent 70%);
-}
 .pd__block {
   margin-bottom: 36px;
 }
@@ -206,14 +195,6 @@ const others = computed(() => projects.filter((p) => p.id !== route.params.id))
 .pd__skills-link {
   margin: 12px 0 0;
   font-size: 0.9rem;
-}
-.todo {
-  padding: 10px 14px;
-  border: 1px dashed var(--line-strong);
-  border-radius: 10px;
-  font-size: 0.9rem;
-  font-style: italic;
-  color: var(--ink-soft);
 }
 
 .pd__side {

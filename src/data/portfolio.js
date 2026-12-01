@@ -2,7 +2,6 @@
 //  CONTENU DU PORTFOLIO — « Système Noé »
 //  Tout le texte du site est ici : pas besoin de toucher aux
 //  pages pour modifier le contenu.
-//  Les champs marqués « TODO » sont à compléter / vérifier.
 // ─────────────────────────────────────────────────────────────
 
 export const profile = {
