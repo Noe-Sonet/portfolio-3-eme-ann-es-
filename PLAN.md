@@ -11,7 +11,7 @@
 | 4 | Centres d'intérêt — renommer « Profil pilote » | ✅ fait |
 | 5 | Veille en mini-blog — 3 vrais articles, une page par article | ✅ fait (à relire par Noé) |
 | 6 | Contact — Formspree, LinkedIn, profil GitHub et README | ✅ fait |
-| 9 | Hébergement, nom de domaine, PageSpeed, dépôt Moodle | ✅ en ligne — reste PageSpeed + dépôt Moodle (Noé) |
+| 9 | Hébergement, nom de domaine, PageSpeed, dépôt Moodle | ✅ fait — PageSpeed 99–100, lien déposé sur Moodle |
 | 8 | CV — fautes, style du site, lien vers le portfolio | ✅ fait (style du site : non, facultatif « dans l'idéal » §7.5) |
 | 7 | Style et ergonomie — liens soulignés, libellés, polices, lazy load, orthographe | ⏳ suivante |
 
