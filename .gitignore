@@ -3,5 +3,5 @@ dist
 .DS_Store
 *.log
 
-# CV : à ajouter plus tard en version sans adresse postale
-public/cv/*.pdf
+# Le CV (public/cv) est versionné : version sans adresse postale, générée depuis cv-source/cv.html
+

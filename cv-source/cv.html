@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<title>CV — Noé Sonet</title>
+<!-- Source du CV. Export PDF : voir cv-source/README.md -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 210mm; height: 297mm; overflow: hidden; }
+  body {
+    font-family: 'Poppins', sans-serif; font-size: 8.3pt; line-height: 1.4; color: #2b3445;
+    display: grid; grid-template-columns: 70mm 1fr;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  a { color: inherit; text-decoration: none; }
+
+  /* ── Colonne gauche ── */
+  .side { background: #13305a; color: #fff; padding: 0 9mm 8mm; }
+  .side__top { background: #1b4270; margin: 0 -9mm 6mm; padding: 9mm 0 7mm; display: flex; justify-content: center; }
+  .photo { width: 49mm; height: 49mm; border-radius: 50%; border: 1.6mm solid #5cb4f2; object-fit: cover; object-position: 50% 20%; }
+  .side h2 { font-size: 10pt; font-weight: 700; letter-spacing: .02em; margin: 5mm 0 2.5mm; padding-bottom: 1.4mm; border-bottom: .3mm solid rgba(255,255,255,.3); position: relative; }
+  .side h2::after { content: ''; position: absolute; left: 0; bottom: -.6mm; width: 11mm; height: .9mm; background: #5cb4f2; }
+  .side h2:first-of-type { margin-top: 0; }
+  .lbl { font-size: 6.4pt; font-weight: 700; color: #7cc4f7; text-transform: uppercase; margin-top: 2mm; }
+  .side p, .side li { font-size: 8.4pt; }
+  .side .cat { color: #7cc4f7; font-weight: 600; margin-top: 2.2mm; }
+  .side ul { list-style: none; }
+  .side li { padding-left: 3.5mm; position: relative; margin-bottom: .6mm; }
+  .side li::before { content: '•'; position: absolute; left: 0; color: #5cb4f2; }
+  .link { text-decoration: underline; text-underline-offset: .5mm; }
+
+  /* ── Colonne droite ── */
+  .main { padding: 9mm 9mm 6mm 11mm; }
+  h1 { font-size: 30pt; font-weight: 800; color: #13305a; line-height: 1; letter-spacing: .01em; margin: 2mm 0 5mm; }
+  .head { border-left: .9mm solid #5cb4f2; padding-left: 3.5mm; }
+  .head .role { font-size: 10.2pt; font-weight: 700; color: #2f7fc9; }
+  .head .search { font-size: 7.6pt; font-weight: 700; color: #13305a; }
+  .intro { margin-top: 2mm; font-size: 8.5pt; }
+  .main h2 { font-size: 13pt; font-weight: 800; color: #13305a; margin: 4.5mm 0 2mm; padding-bottom: 1mm; border-bottom: .3mm solid #dfe5ee; position: relative; }
+  .main h2::after { content: ''; position: absolute; left: 0; bottom: -.6mm; width: 17mm; height: .9mm; background: #5cb4f2; }
+  .edu { margin-bottom: 2mm; }
+  .edu__row { display: flex; justify-content: space-between; gap: 4mm; }
+  .edu h3 { font-size: 8.8pt; font-weight: 700; color: #2f7fc9; }
+  .edu .year { font-weight: 700; color: #13305a; white-space: nowrap; }
+  .edu p { font-style: italic; }
+  .proj { display: grid; grid-template-columns: 5.5mm 1fr; gap: 2mm; padding: 1.6mm 2.5mm; margin-bottom: .4mm; border-radius: 2mm; }
+  .proj--hl { background: #edf4fc; }
+  .num { width: 4.6mm; height: 4.6mm; border-radius: 50%; background: #2f63a8; color: #fff; font-size: 6.6pt; font-weight: 700; display: grid; place-items: center; margin-top: .3mm; }
+  .proj h3 { font-size: 9.6pt; font-weight: 700; color: #2f63a8; margin-bottom: .6mm; }
+  .tags { display: flex; flex-wrap: wrap; align-items: center; gap: 1.2mm; margin-top: 1.4mm; }
+  .tags b { font-size: 7.6pt; margin-right: 1mm; color: #1d2636; }
+  .tag { font-size: 6.6pt; color: #2f63a8; border: .25mm solid #c9dbf0; background: #f4f8fd; border-radius: 3mm; padding: .2mm 2.2mm; }
+</style>
+</head>
+<body>
+  <aside class="side">
+    <div class="side__top"><img class="photo" src="../public/img/noe.webp" alt="" /></div>
+
+    <h2>COORDONNÉES</h2>
+    <p class="lbl">Naissance</p><p><i>13 Septembre 2006</i></p>
+    <p class="lbl">E-mail</p><p>noe.sonet@edu.univ-fcomte.fr</p>
+    <p class="lbl">Téléphone</p><p>+33 6 76 67 34 60</p>
+    <p class="lbl">Portfolio</p><p><a class="link" href="https://noe-sonet.github.io/">noe-sonet.github.io</a></p>
+    <p class="lbl">GitHub</p><p><a class="link" href="https://github.com/Noe-Sonet/">github.com/Noe-Sonet</a></p>
+    <p class="lbl">Permis</p><p>Permis B</p>
+
+    <h2>COMPÉTENCES TECHNIQUES</h2>
+    <p class="cat">Développement Web</p><p>HTML, CSS, JavaScript, Vue.js, Flask.</p>
+    <p class="cat">Programmation et Base de données</p><p>Python, C, Java, SQL.</p>
+    <p class="cat">Outils &amp; Environnement</p><p>Git (Gestion de versions et collaboration), Linux, Windows, GitHub, Figma, IntelliJ IDEA, Visual Studio Code.</p>
+
+    <h2>COMPÉTENCES Transversal</h2>
+    <p>Travail en équipe, Communication écrite et orale, Rédaction de documents de présentation de projets</p>
+
+    <h2>LANGUE</h2>
+    <p>Anglais : B2 technique</p>
+
+    <h2>CENTRES D’INTÉRÊT</h2>
+    <ul>
+      <li>Veille informatique (Reddit, Newsletters)</li>
+      <li>Handball depuis 6 ans</li>
+      <li>Course à pied depuis 1 an</li>
+      <li>Musculation depuis 1 an</li>
+      <li>Jeux vidéo</li>
+    </ul>
+  </aside>
+
+  <main class="main">
+    <h1>NOÉ SONET</h1>
+    <div class="head">
+      <p class="role">ÉTUDIANT BUT INFORMATIQUE - DÉVELOPPEUR WEB JUNIOR</p>
+      <p class="search">RECHERCHE DE STAGE DE 14 À 16 SEMAINES (À PARTIR DU 11 JANVIER 2027)</p>
+    </div>
+    <p class="intro">Étudiant en Bachelor Universitaire de Technologie (BUT) Informatique, je recherche un stage de 14 à 16 semaines en développement. Curieux et motivé, je cherche une opportunité pour approfondir mes connaissances en numérique et découvrir les enjeux concrets du secteur.</p>
+
+    <h2>FORMATION</h2>
+    <div class="edu">
+      <div class="edu__row"><h3>Bachelor Universitaire de Technologie (BUT) Informatique, IUT Nord Franche-Comté - Belfort</h3><span class="year">2024 – 2027</span></div>
+      <p>Parcours Réalisation d’applications : conception, développement, validation en deuxième années</p>
+    </div>
+    <div class="edu">
+      <div class="edu__row"><h3>BACCALAURÉAT TECHNOLOGIQUE AU LYCÉE RAOUL FOLLEREAU</h3><span class="year">2024</span></div>
+      <p>STI2D (Sciences et Technologies de l’Industrie et du Développement Durable)<br />Spécialité : SIN ( Systèmes d’Information et Numérique)</p>
+    </div>
+
+    <h2>PROJETS UNIVERSITAIRES ET PERSONNELS</h2>
+    <div class="proj proj--hl">
+      <span class="num">1</span>
+      <div>
+        <h3>Stage : création de « Sexplore » pour Sexploration by N</h3>
+        <p>Création d’une nouvelle partie complète du site de l’entreprise, Sexplore, pour transformer ses jeux de cartes physiques en jeux interactifs jouables en ligne.<br />Interface adaptée à tous les écrans, navigation claire, respect de l’identité visuelle et logique entre version gratuite et version complète.</p>
+        <div class="tags"><b>Environnement technique</b><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">JSON</span><span class="tag">Figma</span><span class="tag">e-monsite</span><span class="tag">GitHub</span></div>
+      </div>
+    </div>
+    <div class="proj">
+      <span class="num">2</span>
+      <div>
+        <h3>Création d’une API complète pour le GoldenCoast</h3>
+        <p>Développement d'une API complète pour la gestion des flux de données de l'événement.<br />Intégration des interfaces utilisateurs et sécurisation des échanges de données.</p>
+        <div class="tags"><b>Environnement technique</b><span class="tag">Java</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Vue.js</span><span class="tag">MongoDB</span></div>
+      </div>
+    </div>
+    <div class="proj">
+      <span class="num">3</span>
+      <div>
+        <h3>Jeu de Puissance X</h3>
+        <p>Conception d'un algorithme de jeu (Bot) et gestion des règles complexes.<br />Création d'une interface graphique interactive et réactive pour l'expérience utilisateur.<br /><b>Compétence clé :</b> Résolution de problèmes algorithmiques.</p>
+      </div>
+    </div>
+    <div class="proj">
+      <span class="num">4</span>
+      <div>
+        <h3>Site web e-commerce</h3>
+        <p>Conception et développement d’un site web de vente de skis, incluant des interfaces utilisateurs et administrateur avec un système de gestion des stocks.<br /><b>Organisation :</b> Projet en équipe de 4 personnes, réalisé de janvier à avril 2025</p>
+        <div class="tags"><b>Compétences mobilisées</b><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">SQL</span><span class="tag">Python</span></div>
+      </div>
+    </div>
+    <div class="proj">
+      <span class="num">5</span>
+      <div>
+        <h3>Emploi saisonnier – Beaume Toiture Terrasse SARL</h3>
+        <p>Travail en équipe sur des chantiers de bâtiment pendant quatre étés (2023–2026), avec participation aux travaux de toiture et de terrasse.<br />Respect des délais, des consignes de sécurité et des exigences de qualité.</p>
+        <div class="tags"><b>Compétences mobilisées</b><span class="tag">Endurance</span><span class="tag">Rigueur</span><span class="tag">Discipline</span><span class="tag">Travail en équipe</span></div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

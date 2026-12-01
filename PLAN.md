@@ -10,17 +10,35 @@
 | 3 | Compétences — aligner avec le CV, anglais B2 | ✅ fait |
 | 4 | Centres d'intérêt — renommer « Profil pilote » | ✅ fait |
 | 5 | Veille en mini-blog — 3 vrais articles, une page par article | ✅ fait (à relire par Noé) |
-| 6 | Contact — Formspree, LinkedIn, profil GitHub et README | ⏳ suivante |
+| 6 | Contact — Formspree, LinkedIn, profil GitHub et README | ✅ fait |
+| 9 | Hébergement, nom de domaine, PageSpeed, dépôt Moodle | ✅ en ligne — reste PageSpeed + dépôt Moodle (Noé) |
+| 8 | CV — fautes, style du site, lien vers le portfolio | ⏳ suivante (adresse retirée + lien portfolio déjà faits) |
 | 7 | Style et ergonomie — liens soulignés, libellés, polices, lazy load, orthographe | à faire |
-| 8 | CV — fautes, style du site, lien vers le portfolio | à faire |
-| 9 | Hébergement, nom de domaine, PageSpeed, dépôt Moodle | à faire |
 
 ## ▶ Reprendre ici (nouvelle session)
-Dernière session : 30/11 au soir — sections 3, 4 et 5 terminées et poussées sur la branche `sections-3-a-5`.
-**Prochaine étape : section 6 (Contact).** Infos à demander à Noé au démarrage :
-1. URL de son profil LinkedIn (s'il en a un ; sinon on retire le champ `linkedin`)
-2. Créer un compte Formspree gratuit → récupérer l'identifiant du formulaire (`https://formspree.io/f/xxxxxx`)
-3. Profil GitHub `Noe-Sonet` : README de profil + README clairs sur les dépôts liés (§7.4, note 2)
+Dernière session : 1/12 (jour du rendu) — sections 6 et 9 faites. **Site en ligne : https://noe-sonet.github.io/**
+**Prochaine étape : section 8 (CV), puis 7 (style).**
+
+### Mettre à jour le site en ligne
+Le site est servi par le dépôt `Noe-Sonet/noe-sonet.github.io` (GitHub Pages, branche `main`, contenu de `dist/` + `.nojekyll`).
+Après une modification : `npm run build`, puis copier le contenu de `dist/` dans un clone de ce dépôt, commit, push (1 à 2 min de délai).
+
+## Section 9 — Mise en ligne ✅
+- Adresse choisie par Noé : `noe-sonet.github.io` (gratuit, GitHub Pages) ; routeur en mode hash → pas de config serveur
+- CV, favicon, images et JS vérifiés en ligne (HTTP 200), pages Accueil et Contact vérifiées dans Chrome
+- README de profil mis à jour avec le lien du portfolio
+- PageSpeed : quota de l'API dépassé, Lighthouse local refusé → Noé teste sur https://pagespeed.web.dev
+- Dépôt du lien sur Moodle : à faire par Noé
+
+## Section 8 — CV (en cours)
+- CV refait en HTML (`cv-source/cv.html`, même mise en page que l'original) → `public/cv/CV_Noe_Sonet.pdf`, maintenant versionné
+- Fait : adresse postale retirée, lien `noe-sonet.github.io` ajouté (§9.3). Texte identique à l'original pour le reste
+
+## Section 6 — Contact ✅
+- Pas de LinkedIn (champ retiré) ; formulaire branché sur Formspree `https://formspree.io/f/xljbqedv` (Noé doit confirmer le formulaire via le mail Formspree au premier envoi)
+- Mention données personnelles corrigée (Formspree stocke les messages) ; bouton « Envoyer le message »
+- README de profil publié : https://github.com/Noe-Sonet/Noe-Sonet (lien portfolio `PORTFOLIO_URL` à remplacer en section 9)
+- README des dépôts d'Ethan (`SAE_S3`, `SAE_2.126`) faibles mais Noé ne veut pas qu'on les réécrive ; épinglage des dépôts fait à la main par Noé
 
 À faire par Noé : relire les 3 articles de veille et les reformuler avec ses mots (§9.1 : « formulez votre texte vous-même »).
 
