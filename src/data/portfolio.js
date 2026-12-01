@@ -531,7 +531,7 @@ export const articles = [
       {
         title: "Pourquoi ça marche",
         paragraphs: [
-          "Pour une IA, tout est du texte : elle ne fait pas vraiment la différence entre les données qu'elle lit et les ordres qu'on lui donne. C'est ce qu'on appelle l'injection de prompt, et l'OWASP la place en tête des risques pour les applications d'IA. Ça m'a tout de suite fait penser à l'injection SQL, sauf que contre l'injection SQL on a les requêtes préparées, alors qu'ici rien ne protège complètement.",
+          "Pour une IA, tout est du texte : elle ne fait pas vraiment la différence entre les données qu'elle lit et les ordres qu'on lui donne. C'est ce qu'on appelle l'injection de prompt, et l'OWASP la place en tête des risques pour les applications d'IA. Pour l'instant, aucune technique ne permet de s'en protéger complètement.",
           "Les trois éditeurs ont corrigé la faille et payé des primes aux chercheurs, de 100 à 1 337 dollars. Anthropic l'a classée critique, avec une note de 9,4 sur 10.",
         ],
       },
