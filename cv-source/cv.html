@@ -18,14 +18,14 @@
 
   /* ── Colonne gauche ── */
   .side { background: #13305a; color: #fff; padding: 0 9mm 8mm; }
-  .side__top { background: #1b4270; margin: 0 -9mm 6mm; padding: 9mm 0 7mm; display: flex; justify-content: center; }
-  .photo { width: 49mm; height: 49mm; border-radius: 50%; border: 1.6mm solid #5cb4f2; object-fit: cover; object-position: 50% 20%; }
-  .side h2 { font-size: 10pt; font-weight: 700; letter-spacing: .02em; margin: 5mm 0 2.5mm; padding-bottom: 1.4mm; border-bottom: .3mm solid rgba(255,255,255,.3); position: relative; }
+  .side__top { background: #1b4270; margin: 0 -9mm 4.5mm; padding: 7mm 0 5mm; display: flex; justify-content: center; }
+  .photo { width: 40mm; height: 40mm; border-radius: 50%; border: 1.6mm solid #5cb4f2; object-fit: cover; object-position: 50% 20%; }
+  .side h2 { font-size: 9.2pt; font-weight: 700; letter-spacing: .01em; margin: 3.8mm 0 2mm; padding-bottom: 1.4mm; border-bottom: .3mm solid rgba(255,255,255,.3); position: relative; }
   .side h2::after { content: ''; position: absolute; left: 0; bottom: -.6mm; width: 11mm; height: .9mm; background: #5cb4f2; }
   .side h2:first-of-type { margin-top: 0; }
-  .lbl { font-size: 6.4pt; font-weight: 700; color: #7cc4f7; text-transform: uppercase; margin-top: 2mm; }
-  .side p, .side li { font-size: 8.4pt; }
-  .side .cat { color: #7cc4f7; font-weight: 600; margin-top: 2.2mm; }
+  .lbl { font-size: 6.4pt; font-weight: 700; color: #7cc4f7; text-transform: uppercase; margin-top: 1.4mm; }
+  .side p, .side li { font-size: 8pt; }
+  .side .cat { color: #7cc4f7; font-weight: 600; margin-top: 1.6mm; }
   .side ul { list-style: none; }
   .side li { padding-left: 3.5mm; position: relative; margin-bottom: .6mm; }
   .side li::before { content: '•'; position: absolute; left: 0; color: #5cb4f2; }
@@ -49,6 +49,7 @@
   .proj--hl { background: #edf4fc; }
   .num { width: 4.6mm; height: 4.6mm; border-radius: 50%; background: #2f63a8; color: #fff; font-size: 6.6pt; font-weight: 700; display: grid; place-items: center; margin-top: .3mm; }
   .proj h3 { font-size: 9.6pt; font-weight: 700; color: #2f63a8; margin-bottom: .6mm; }
+  .meta { font-size: 7.4pt; font-style: italic; color: #5a6578; margin: -.4mm 0 .6mm; }
   .tags { display: flex; flex-wrap: wrap; align-items: center; gap: 1.2mm; margin-top: 1.4mm; }
   .tags b { font-size: 7.6pt; margin-right: 1mm; color: #1d2636; }
   .tag { font-size: 6.6pt; color: #2f63a8; border: .25mm solid #c9dbf0; background: #f4f8fd; border-radius: 3mm; padding: .2mm 2.2mm; }
@@ -59,7 +60,7 @@
     <div class="side__top"><img class="photo" src="../public/img/noe.webp" alt="" /></div>
 
     <h2>COORDONNÉES</h2>
-    <p class="lbl">Naissance</p><p><i>13 Septembre 2006</i></p>
+    <p class="lbl">Naissance</p><p><i>13 septembre 2006</i></p>
     <p class="lbl">E-mail</p><p>noe.sonet@edu.univ-fcomte.fr</p>
     <p class="lbl">Téléphone</p><p>+33 6 76 67 34 60</p>
     <p class="lbl">Portfolio</p><p><a class="link" href="https://noe-sonet.github.io/">noe-sonet.github.io</a></p>
@@ -67,19 +68,21 @@
     <p class="lbl">Permis</p><p>Permis B</p>
 
     <h2>COMPÉTENCES TECHNIQUES</h2>
-    <p class="cat">Développement Web</p><p>HTML, CSS, JavaScript, Vue.js, Flask.</p>
-    <p class="cat">Programmation et Base de données</p><p>Python, C, Java, SQL.</p>
-    <p class="cat">Outils &amp; Environnement</p><p>Git (Gestion de versions et collaboration), Linux, Windows, GitHub, Figma, IntelliJ IDEA, Visual Studio Code.</p>
+    <p class="cat">Front-end</p><p>HTML, CSS, JavaScript, Vue.js, Pinia, responsive design</p>
+    <p class="cat">Back-end &amp; données</p><p>Node.js, Express, API REST, JSON, SQL / PostgreSQL, JWT</p>
+    <p class="cat">Applications Java</p><p>Java, JavaFX, JUnit, architecture MVC</p>
+    <p class="cat">Autres langages</p><p>Python, Flask, C</p>
+    <p class="cat">Outils &amp; mise en ligne</p><p>Git / GitHub, Figma, Swagger, Render, e-monsite, Linux, Windows, IntelliJ IDEA, VS Code</p>
 
-    <h2>COMPÉTENCES Transversal</h2>
-    <p>Travail en équipe, Communication écrite et orale, Rédaction de documents de présentation de projets</p>
+    <h2>COMPÉTENCES TRANSVERSALES</h2>
+    <p>Autonomie, travail en équipe, rigueur, curiosité, communication écrite et orale, rédaction de documentation</p>
 
     <h2>LANGUE</h2>
-    <p>Anglais : B2 technique</p>
+    <p>Anglais : B2 (documentation et échanges techniques)</p>
 
     <h2>CENTRES D’INTÉRÊT</h2>
     <ul>
-      <li>Veille informatique (Reddit, Newsletters)</li>
+      <li>Veille IA et cybersécurité (Reddit, newsletters, GitHub Trending)</li>
       <li>Handball depuis 6 ans</li>
       <li>Course à pied depuis 1 an</li>
       <li>Musculation depuis 1 an</li>
@@ -93,55 +96,61 @@
       <p class="role">ÉTUDIANT BUT INFORMATIQUE - DÉVELOPPEUR WEB JUNIOR</p>
       <p class="search">RECHERCHE DE STAGE DE 14 À 16 SEMAINES (À PARTIR DU 11 JANVIER 2027)</p>
     </div>
-    <p class="intro">Étudiant en Bachelor Universitaire de Technologie (BUT) Informatique, je recherche un stage de 14 à 16 semaines en développement. Curieux et motivé, je cherche une opportunité pour approfondir mes connaissances en numérique et découvrir les enjeux concrets du secteur.</p>
+    <p class="intro">Étudiant en 3e année de BUT Informatique, je recherche un stage de 14 à 16 semaines en développement web. Curieux et motivé, je veux approfondir mes compétences et découvrir les enjeux concrets du métier.</p>
 
     <h2>FORMATION</h2>
     <div class="edu">
-      <div class="edu__row"><h3>Bachelor Universitaire de Technologie (BUT) Informatique, IUT Nord Franche-Comté - Belfort</h3><span class="year">2024 – 2027</span></div>
-      <p>Parcours Réalisation d’applications : conception, développement, validation en deuxième années</p>
+      <div class="edu__row"><h3>BUT Informatique – IUT Nord Franche-Comté, Belfort</h3><span class="year">2024 – 2027</span></div>
+      <p>Parcours « Réalisation d’applications : conception, développement, validation » (depuis la 2e année)</p>
     </div>
     <div class="edu">
-      <div class="edu__row"><h3>BACCALAURÉAT TECHNOLOGIQUE AU LYCÉE RAOUL FOLLEREAU</h3><span class="year">2024</span></div>
-      <p>STI2D (Sciences et Technologies de l’Industrie et du Développement Durable)<br />Spécialité : SIN ( Systèmes d’Information et Numérique)</p>
+      <div class="edu__row"><h3>Baccalauréat technologique STI2D – Lycée Raoul Follereau</h3><span class="year">2024</span></div>
+      <p>Spécialité SIN (Systèmes d’Information et Numérique)</p>
     </div>
 
-    <h2>PROJETS UNIVERSITAIRES ET PERSONNELS</h2>
+    <h2>EXPÉRIENCES ET PROJETS</h2>
     <div class="proj proj--hl">
       <span class="num">1</span>
       <div>
-        <h3>Stage : création de « Sexplore » pour Sexploration by N</h3>
-        <p>Création d’une nouvelle partie complète du site de l’entreprise, Sexplore, pour transformer ses jeux de cartes physiques en jeux interactifs jouables en ligne.<br />Interface adaptée à tous les écrans, navigation claire, respect de l’identité visuelle et logique entre version gratuite et version complète.</p>
-        <div class="tags"><b>Environnement technique</b><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">JSON</span><span class="tag">Figma</span><span class="tag">e-monsite</span><span class="tag">GitHub</span></div>
+        <h3>Stage de développement web – Sexploration by N</h3>
+        <p class="meta">7 avril – 5 juin 2026 (9 semaines)</p>
+        <p><b>Sexplore :</b> transformation des jeux de cartes de l’entreprise en jeux interactifs jouables en ligne, sur tous les écrans, avec une version gratuite et une version complète.<br /><b>Sexo’Quiz Live :</b> quiz en groupe façon Kahoot, les équipes répondent depuis leur téléphone.</p>
+        <div class="tags"><b>Environnement technique</b><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">API REST</span><span class="tag">Figma</span><span class="tag">e-monsite</span><span class="tag">Render</span></div>
       </div>
     </div>
     <div class="proj">
       <span class="num">2</span>
       <div>
-        <h3>Création d’une API complète pour le GoldenCoast</h3>
-        <p>Développement d'une API complète pour la gestion des flux de données de l'événement.<br />Intégration des interfaces utilisateurs et sécurisation des échanges de données.</p>
-        <div class="tags"><b>Environnement technique</b><span class="tag">Java</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Vue.js</span><span class="tag">MongoDB</span></div>
+        <h3>Golden Coast Festival – site complet d’un festival</h3>
+        <p class="meta">Projet universitaire (SAÉ) · équipe de 4 · sept. 2025 – avril 2026</p>
+        <p>Billetterie, carte interactive des stands, avis des festivaliers et tableau de bord pour les organisateurs.<br />Mon rôle : front-end en Vue.js (accueil, panier, paiement, avis) et correction de l’inscription côté API.</p>
+        <div class="tags"><b>Environnement technique</b><span class="tag">Vue.js</span><span class="tag">Pinia</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">PostgreSQL</span><span class="tag">JWT</span><span class="tag">Swagger</span></div>
       </div>
     </div>
     <div class="proj">
       <span class="num">3</span>
       <div>
-        <h3>Jeu de Puissance X</h3>
-        <p>Conception d'un algorithme de jeu (Bot) et gestion des règles complexes.<br />Création d'une interface graphique interactive et réactive pour l'expérience utilisateur.<br /><b>Compétence clé :</b> Résolution de problèmes algorithmiques.</p>
+        <h3>Puissance X – jeu de bureau en Java</h3>
+        <p class="meta">Projet universitaire (SAÉ) · équipe de 5 · mai – juin 2025</p>
+        <p>Puissance 4 où l’on choisit la taille de la grille, à deux ou contre un bot à trois niveaux.<br />Mon rôle : le bot de niveau moyen (gagner, sinon bloquer l’adversaire) et le guide des tests unitaires.</p>
+        <div class="tags"><b>Environnement technique</b><span class="tag">Java</span><span class="tag">JavaFX</span><span class="tag">JUnit</span><span class="tag">MVC</span></div>
       </div>
     </div>
     <div class="proj">
       <span class="num">4</span>
       <div>
-        <h3>Site web e-commerce</h3>
-        <p>Conception et développement d’un site web de vente de skis, incluant des interfaces utilisateurs et administrateur avec un système de gestion des stocks.<br /><b>Organisation :</b> Projet en équipe de 4 personnes, réalisé de janvier à avril 2025</p>
-        <div class="tags"><b>Compétences mobilisées</b><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">SQL</span><span class="tag">Python</span></div>
+        <h3>Site e-commerce de vente de skis</h3>
+        <p class="meta">Projet universitaire · équipe de 4 · janvier – avril 2025</p>
+        <p>Interfaces client et administrateur, avec gestion des stocks.</p>
+        <div class="tags"><b>Environnement technique</b><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">HTML</span><span class="tag">CSS</span></div>
       </div>
     </div>
     <div class="proj">
       <span class="num">5</span>
       <div>
         <h3>Emploi saisonnier – Beaume Toiture Terrasse SARL</h3>
-        <p>Travail en équipe sur des chantiers de bâtiment pendant quatre étés (2023–2026), avec participation aux travaux de toiture et de terrasse.<br />Respect des délais, des consignes de sécurité et des exigences de qualité.</p>
+        <p class="meta">Quatre étés, 2023 – 2026</p>
+        <p>Travaux de toiture et de terrasse en équipe, dans le respect des délais, des consignes de sécurité et des exigences de qualité.</p>
         <div class="tags"><b>Compétences mobilisées</b><span class="tag">Endurance</span><span class="tag">Rigueur</span><span class="tag">Discipline</span><span class="tag">Travail en équipe</span></div>
       </div>
     </div>
