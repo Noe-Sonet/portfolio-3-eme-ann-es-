@@ -17,7 +17,13 @@
 
 ## ▶ Reprendre ici (nouvelle session)
 Dernière session : 1/12 (jour du rendu) — sections 6 et 9 faites. **Site en ligne : https://noe-sonet.github.io/**
-**Les 9 sections sont faites.** Restent à Noé : relire les textes (orthographe) et reformuler les articles de veille avec ses mots (§9.1).
+**Les 9 sections sont faites.**
+
+### ☐ Reste à faire (Noé)
+- [ ] Relire tous les textes du site (orthographe, « expression correcte » §9.1) — texte dans `src/data/portfolio.js`
+- [ ] Reformuler les 3 articles de veille avec ses propres mots (§9.1 : « formulez votre texte vous-même »)
+- [ ] Rendu Moodle : déposer le fichier `Lien_portfolio_Noe_Sonet.txt` (dossier `portfolio`, hors dépôt) — lien du site + note : adresse postale retirée du CV car le portfolio est public sur GitHub
+- [ ] Après chaque modification : rebuild + remise en ligne (voir « Mettre à jour le site en ligne »)
 
 ### Mettre à jour le site en ligne
 Le site est servi par le dépôt `Noe-Sonet/noe-sonet.github.io` (GitHub Pages, branche `main`, contenu de `dist/` + `.nojekyll`).
