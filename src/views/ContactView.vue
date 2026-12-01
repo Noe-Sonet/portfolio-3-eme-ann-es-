@@ -62,7 +62,7 @@ async function submit() {
     <div class="container">
       <PageHeader
         planet="contact"
-        lead="Un stage, un projet ou une simple question ? Envoyez-moi un signal, je réponds rapidement."
+        lead="Pour un stage ou une simple question, écrivez-moi : je réponds rapidement."
       />
 
       <div class="contact">

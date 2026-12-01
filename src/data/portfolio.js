@@ -119,8 +119,8 @@ export const about = {
   paragraphs: [
     "Je m'appelle Noé Sonet, j'ai 20 ans et je suis en troisième année de BUT Informatique à l'IUT Nord Franche-Comté, à Belfort. Développeur web junior, je recherche un stage de 14 à 16 semaines à partir du 11 janvier 2027.",
     "Ce sont les jeux vidéo qui m'ont amené à l'informatique. J'y suis resté parce que c'est un domaine qui évolue sans arrêt et qu'on retrouve partout : santé, commerce, sport, loisirs…",
-    "Ce que j'aime dans le développement, c'est résoudre des problèmes. Il n'existe jamais une seule bonne solution : je cherche la mienne, je la teste, puis j'ai le plaisir de voir mon projet prendre forme.",
-    "Curieux, j'apprends beaucoup par moi-même, en lisant la documentation et en testant. C'est ainsi que, pendant mon stage chez Sexploration by N, j'ai été le seul développeur du projet et que j'ai proposé puis réalisé Sexo'Quiz Live, une application que personne ne m'avait demandée.",
+    "Ce que j'aime dans le développement, c'est résoudre des problèmes. Il y a rarement une seule bonne solution : je cherche la mienne, je la teste, et c'est satisfaisant de voir le projet prendre forme.",
+    "J'apprends beaucoup par moi-même, en lisant la documentation et en testant. Ça m'a servi pendant mon stage chez Sexploration by N, où j'étais le seul développeur : j'y ai même proposé puis réalisé Sexo'Quiz Live, une application que personne ne m'avait demandée.",
     "Quatre étés sur des chantiers de toiture m'ont appris à soigner mon travail et à finir dans les temps. Même si je passais mes journées sur le toit, j'en ai retenu une règle qui vaut aussi pour le code : tout repose sur de bonnes fondations.",
   ],
   // Veille évoquée dans « À propos » (critère §9.3) — suivie d'un lien vers la page Veille
@@ -139,7 +139,7 @@ export const about = {
     },
     {
       period: '2024',
-      title: 'Baccalauréat STI2D — spécialité SIN',
+      title: 'Baccalauréat STI2D, spécialité SIN',
       place: 'Lycée Raoul Follereau',
       detail: "Systèmes d'Information et Numérique",
     },
@@ -154,7 +154,7 @@ export const about = {
     },
     {
       period: '2023 — 2026 · étés',
-      title: 'Emploi saisonnier — toiture & terrasse',
+      title: 'Emploi saisonnier en toiture et terrasse',
       place: 'Beaume Toiture Terrasse SARL',
       detail: 'Chantiers de toiture en équipe, avec le travail en hauteur et les règles de sécurité qui vont avec.',
     },
@@ -186,7 +186,7 @@ export const projects = [
       'Intégration au site existant (e-monsite) en respectant son identité visuelle',
     ],
     challenges:
-      "Le dirigeant avait une idée précise du résultat, mais pas de cadre technique : j'ai rédigé avec lui un cahier des charges pour transformer cette idée en fonctionnalités concrètes. Côté technique, le plus difficile a été de garder la carte, les réponses et le texte du verso lisibles sur petit écran. J'ai rendu le placement des réponses paramétrable dans le JSON (top, left, width, gap) et ajusté le CSS responsive carte par carte.",
+      "Le dirigeant avait une idée précise du résultat, mais pas de cadre technique : j'ai rédigé avec lui un cahier des charges pour traduire cette idée en fonctionnalités. Côté technique, le plus difficile a été de garder la carte, les réponses et le texte du verso lisibles sur petit écran. J'ai rendu le placement des réponses paramétrable dans le JSON (top, left, width, gap) et ajusté le CSS responsive carte par carte.",
     role:
       "Seul développeur du projet : cadrage et cahier des charges, maquettes Figma, développement, tests, intégration sur e-monsite, mise en ligne, puis rédaction d'une documentation de reprise pour que le dirigeant puisse gérer le site en autonomie.",
     stack: ['HTML', 'CSS', 'JavaScript', 'JSON', 'Responsive design', 'Figma', 'Git / GitHub', 'e-monsite'],
@@ -389,8 +389,8 @@ export const softSkills = [
   },
   {
     icon: 'rocket',
-    title: 'Mise en ligne & livraison',
-    text: 'Livrer une version réellement utilisable, vérifier le parcours utilisateur et la mettre en production.',
+    title: 'Mise en ligne',
+    text: 'Tester le parcours utilisateur avant de livrer, puis mettre en production une version utilisable.',
     projects: ['sexplore', 'sexoquiz-live'],
   },
 ]
@@ -417,14 +417,14 @@ export const interests = {
       icon: 'gym',
       title: 'Musculation',
       since: 'depuis 1 an',
-      text: 'Un programme, un suivi, des objectifs mesurables : presque de la gestion de projet.',
-      brings: 'la discipline et le suivi des objectifs',
+      text: "Je suis un programme avec des objectifs que je peux mesurer, un peu comme on suit l'avancement d'un projet.",
+      brings: 'la discipline',
     },
     {
       icon: 'game',
       title: 'Jeux vidéo',
       since: 'depuis toujours',
-      text: "Ce qui m'a donné envie de comprendre comment fonctionnent les programmes.",
+      text: "C'est ce qui m'a donné envie de comprendre comment fonctionnent les programmes.",
       brings: 'la curiosité et le goût de résoudre des problèmes',
     },
   ],

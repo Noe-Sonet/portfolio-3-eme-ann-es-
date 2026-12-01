@@ -60,7 +60,7 @@ const icons = {
     <div class="container">
       <PageHeader
         planet="arsenal"
-        lead="Les langages, outils et qualités que j'ai mis en pratique. Pour chaque compétence, vous voyez dans quels projets je l'ai réellement utilisée : cliquez sur un projet pour l'ouvrir."
+        lead="Les langages, outils et qualités que j'ai mis en pratique. Pour chaque compétence, vous voyez dans quels projets je l'ai utilisée : cliquez sur un projet pour l'ouvrir."
       />
 
       <!-- Filtre par projet -->
