@@ -12,12 +12,12 @@
 | 5 | Veille en mini-blog — 3 vrais articles, une page par article | ✅ fait (à relire par Noé) |
 | 6 | Contact — Formspree, LinkedIn, profil GitHub et README | ✅ fait |
 | 9 | Hébergement, nom de domaine, PageSpeed, dépôt Moodle | ✅ en ligne — reste PageSpeed + dépôt Moodle (Noé) |
-| 8 | CV — fautes, style du site, lien vers le portfolio | ⏳ suivante (adresse retirée + lien portfolio déjà faits) |
-| 7 | Style et ergonomie — liens soulignés, libellés, polices, lazy load, orthographe | à faire |
+| 8 | CV — fautes, style du site, lien vers le portfolio | ✅ fait (style du site : non, facultatif « dans l'idéal » §7.5) |
+| 7 | Style et ergonomie — liens soulignés, libellés, polices, lazy load, orthographe | ⏳ suivante |
 
 ## ▶ Reprendre ici (nouvelle session)
 Dernière session : 1/12 (jour du rendu) — sections 6 et 9 faites. **Site en ligne : https://noe-sonet.github.io/**
-**Prochaine étape : section 8 (CV), puis 7 (style).**
+**Prochaine étape : section 7 (style). PageSpeed : 99–100 partout (mesuré par Noé). Lien déposé sur Moodle par Noé le 1/12.**
 
 ### Mettre à jour le site en ligne
 Le site est servi par le dépôt `Noe-Sonet/noe-sonet.github.io` (GitHub Pages, branche `main`, contenu de `dist/` + `.nojekyll`).
@@ -30,7 +30,7 @@ Après une modification : `npm run build`, puis copier le contenu de `dist/` dan
 - PageSpeed : quota de l'API dépassé, Lighthouse local refusé → Noé teste sur https://pagespeed.web.dev
 - Dépôt du lien sur Moodle : à faire par Noé
 
-## Section 8 — CV (en cours)
+## Section 8 — CV ✅
 - CV refait en HTML (`cv-source/cv.html`, même mise en page que l'original) → `public/cv/CV_Noe_Sonet.pdf`, maintenant versionné
 - Fait : adresse postale retirée, lien `noe-sonet.github.io` ajouté (§9.3). Texte identique à l'original pour le reste
 
@@ -101,3 +101,6 @@ Outils temporaires (JDK, JavaFX, PostgreSQL portables, scripts de capture) : dos
 ## À traiter en section 8 (CV)
 - Le CV décrit Golden Coast avec « Java, MongoDB » alors que le site (vérifié sur les commits) dit Node.js / Express / PostgreSQL → corriger le CV
 - Le CV doit lister les mêmes compétences que le site (JavaFX, JUnit, Node.js, Express…)
+- Corrections : Golden Coast (Vue.js, Pinia, Node.js, Express, PostgreSQL, JWT, Swagger au lieu de Java / MongoDB), compétences alignées sur le site, Sexo'Quiz Live ajouté au stage avec ses dates, contexte (cadre · équipe · dates) et rôle sur chaque projet
+- Fautes : « COMPÉTENCES Transversal », « en deuxième années », « 13 Septembre », « SIN ( Systèmes », « GoldenCoast » ; titre « Projets universitaires et personnels » → « Expériences et projets » (l'emploi saisonnier n'est pas un projet)
+- Toujours sur le CV public : téléphone et date de naissance (choix de Noé)
