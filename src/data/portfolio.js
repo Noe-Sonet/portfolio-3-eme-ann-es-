@@ -12,7 +12,7 @@ export const profile = {
   tagline: 'Système Noé',
   location: 'Belfort · Franche-Comté',
   intro:
-    "Étudiant en BUT Informatique, je conçois des sites et des applications web clairs, rapides et accessibles. Bienvenue dans mon système : chaque planète vous présente une facette de mon travail.",
+    "Étudiant en BUT Informatique, je conçois des sites et des applications web clairs, rapides et accessibles. Bienvenue dans mon système : chaque planète vous présente une facette de mon travail.",
   availability: 'Stage de 14 à 16 semaines · dès le 11 janvier 2027',
   email: 'noe.sonet@edu.univ-fcomte.fr',
   github: 'https://github.com/Noe-Sonet/',
@@ -23,7 +23,7 @@ export const profile = {
 // name    : nom « spatial »          section : nom classique (lisible)
 // orbit   : 0 = soleil, puis du plus proche au plus éloigné
 // angle   : position de départ sur l'orbite (degrés)
-// period  : durée d'une révolution (secondes)
+// period  : durée d'une révolution (secondes)
 export const planets = [
   {
     id: 'soleil',
@@ -118,14 +118,14 @@ export const about = {
   // 1er paragraphe = résumé (§6.1) ; une idée par paragraphe ; le dernier = clin d'œil
   paragraphs: [
     "Je m'appelle Noé Sonet, j'ai 20 ans et je suis en troisième année de BUT Informatique à l'IUT Nord Franche-Comté, à Belfort. Développeur web junior, je recherche un stage de 14 à 16 semaines à partir du 11 janvier 2027.",
-    "Ce sont les jeux vidéo qui m'ont amené à l'informatique. J'y suis resté parce que c'est un domaine qui évolue sans arrêt et qu'on retrouve partout : santé, commerce, sport, loisirs…",
-    "Ce que j'aime dans le développement, c'est résoudre des problèmes. Il n'existe jamais une seule bonne solution : je cherche la mienne, je la teste, puis j'ai le plaisir de voir mon projet prendre forme.",
+    "Ce sont les jeux vidéo qui m'ont amené à l'informatique. J'y suis resté parce que c'est un domaine qui évolue sans arrêt et qu'on retrouve partout : santé, commerce, sport, loisirs…",
+    "Ce que j'aime dans le développement, c'est résoudre des problèmes. Il n'existe jamais une seule bonne solution : je cherche la mienne, je la teste, puis j'ai le plaisir de voir mon projet prendre forme.",
     "Curieux, j'apprends beaucoup par moi-même, en lisant la documentation et en testant. C'est ainsi que, pendant mon stage chez Sexploration by N, j'ai été le seul développeur du projet et que j'ai proposé puis réalisé Sexo'Quiz Live, une application que personne ne m'avait demandée.",
-    "Quatre étés sur des chantiers de toiture m'ont appris la rigueur, la sécurité et le respect des délais. Et une chose que j'applique aussi au code : un travail solide commence toujours par de bonnes fondations.",
+    "Quatre étés sur des chantiers de toiture m'ont appris la rigueur, la sécurité et le respect des délais. Et une chose que j'applique aussi au code : un travail solide commence toujours par de bonnes fondations.",
   ],
   // Veille évoquée dans « À propos » (critère §9.3) — suivie d'un lien vers la page Veille
   watch:
-    "Pour rester à jour, je fais de la veille chaque semaine : Reddit, newsletters et GitHub Trending, surtout autour du développement web, de l'IA et de la cybersécurité.",
+    "Pour rester à jour, je fais de la veille chaque semaine : Reddit, newsletters et GitHub Trending, surtout autour du développement web, de l'IA et de la cybersécurité.",
   // Photo : déposer public/img/noe.webp (format 4:5, ~400×500 px) puis indiquer 'img/noe.webp'
   photo: 'img/noe.webp',
   photoAlt: 'Portrait de Noé Sonet',
@@ -135,7 +135,7 @@ export const about = {
       period: '2024 — 2027',
       title: 'BUT Informatique',
       place: 'IUT Nord Franche-Comté · Belfort',
-      detail: "Parcours Réalisation d'applications : conception, développement, validation",
+      detail: "Parcours Réalisation d'applications : conception, développement, validation",
     },
     {
       period: '2024',
@@ -179,23 +179,23 @@ export const projects = [
     summary:
       "Transformer trois jeux de cartes physiques (Sexo'Quiz, Sexotitude Game et Sexo'Act) en jeux interactifs jouables en ligne, directement sur le site de l'entreprise.",
     features: [
-      'Cartes interactives : on répond au recto, le verso affiche la réponse et une explication',
+      'Cartes interactives : on répond au recto, le verso affiche la réponse et une explication',
       'Contenus des cartes stockés en JSON, modifiables sans toucher au code',
       'Affichage adapté au téléphone, à la tablette et à l’ordinateur',
       'Version gratuite (10 premières cartes) et version complète réservée aux abonnés',
       'Intégration au site existant (e-monsite) en respectant son identité visuelle',
     ],
     challenges:
-      "Le dirigeant avait une idée précise du résultat, mais pas de cadre technique : j'ai rédigé avec lui un cahier des charges pour transformer cette idée en fonctionnalités concrètes. Côté technique, le plus difficile a été de garder la carte, les réponses et le texte du verso lisibles sur petit écran. J'ai rendu le placement des réponses paramétrable dans le JSON (top, left, width, gap) et ajusté le CSS responsive carte par carte.",
+      "Le dirigeant avait une idée précise du résultat, mais pas de cadre technique : j'ai rédigé avec lui un cahier des charges pour transformer cette idée en fonctionnalités concrètes. Côté technique, le plus difficile a été de garder la carte, les réponses et le texte du verso lisibles sur petit écran. J'ai rendu le placement des réponses paramétrable dans le JSON (top, left, width, gap) et ajusté le CSS responsive carte par carte.",
     role:
-      "Seul développeur du projet : cadrage et cahier des charges, maquettes Figma, développement, tests, intégration sur e-monsite, mise en ligne, puis rédaction d'une documentation de reprise pour que le dirigeant puisse gérer le site en autonomie.",
+      "Seul développeur du projet : cadrage et cahier des charges, maquettes Figma, développement, tests, intégration sur e-monsite, mise en ligne, puis rédaction d'une documentation de reprise pour que le dirigeant puisse gérer le site en autonomie.",
     stack: ['HTML', 'CSS', 'JavaScript', 'JSON', 'Responsive design', 'Figma', 'Git / GitHub', 'e-monsite'],
     image: 'img/sexplore.webp',
     imageAlt:
-      "Capture annotée de la plateforme Sexplore : page de présentation des trois jeux, page de jeu gratuite, et fenêtre invitant à passer à la version payante",
+      "Capture annotée de la plateforme Sexplore : page de présentation des trois jeux, page de jeu gratuite, et fenêtre invitant à passer à la version payante",
     demo: 'https://www.sexploration.fr',
     demoLabel: 'Voir le site de l’entreprise',
-    repo: '', // dépôt privé (code de l'entreprise) : pas de bouton GitHub
+    repo: '', // dépôt privé (code de l'entreprise) : pas de bouton GitHub
   },
   {
     id: 'sexoquiz-live',
@@ -209,7 +209,7 @@ export const projects = [
     status: 'En ligne',
     featured: true,
     summary:
-      "Une version « grand écran » de Sexo'Quiz pour animer des parties en groupe, façon Kahoot : l'animateur projette les questions, les équipes répondent depuis leur téléphone.",
+      "Une version « grand écran » de Sexo'Quiz pour animer des parties en groupe, façon Kahoot : l'animateur projette les questions, les équipes répondent depuis leur téléphone.",
     features: [
       'Les équipes rejoignent la partie avec un code ou un QR code',
       "Choix d'un nom d'équipe et d'un avatar",
@@ -218,16 +218,16 @@ export const projects = [
       'Hébergé en ligne sur Render',
     ],
     challenges:
-      "Passer d'une page interactive à un système multi-joueurs. Le serveur Node.js (sans framework ni base de données) garde l'état de la partie en mémoire : équipes, question en cours, chrono et scores. Les écrans des joueurs et de l'animateur sont mis à jour instantanément grâce aux Server-Sent Events, sans avoir à recharger la page.",
+      "Passer d'une page interactive à un système multi-joueurs. Le serveur Node.js (sans framework ni base de données) garde l'état de la partie en mémoire : équipes, question en cours, chrono et scores. Les écrans des joueurs et de l'animateur sont mis à jour instantanément grâce aux Server-Sent Events, sans avoir à recharger la page.",
     role:
-      "Conception et développement complets : serveur et API, interfaces joueur et animateur, déploiement sur Render. J'ai aussi rédigé un manuel technique et une version vulgarisée pour que le projet puisse être repris.",
+      "Conception et développement complets : serveur et API, interfaces joueur et animateur, déploiement sur Render. J'ai aussi rédigé un manuel technique et une version vulgarisée pour que le projet puisse être repris.",
     stack: ['Node.js', 'API REST', 'JavaScript', 'HTML', 'CSS', 'JSON', 'Render', 'Git / GitHub'],
     image: 'img/sexoquiz-live.webp',
     imageAlt:
-      "Capture annotée de Sexo'Quiz Live : interface joueur pour rejoindre la partie, interface animateur avec code et QR code, et tableau des scores",
+      "Capture annotée de Sexo'Quiz Live : interface joueur pour rejoindre la partie, interface animateur avec code et QR code, et tableau des scores",
     demo: 'https://sexoquiz-live.onrender.com',
     demoLabel: 'Tester le quiz en ligne',
-    repo: '', // dépôt privé (code de l'entreprise) : pas de bouton GitHub
+    repo: '', // dépôt privé (code de l'entreprise) : pas de bouton GitHub
   },
   {
     id: 'golden-coast',
@@ -240,7 +240,7 @@ export const projects = [
     team: 'Équipe de 4',
     status: 'Livré',
     summary:
-      "Le site complet d'un festival de rap : les festivaliers achètent leurs billets, réservent des services, repèrent les stands sur une carte et laissent leur avis. Les organisateurs suivent tout depuis un tableau de bord.",
+      "Le site complet d'un festival de rap : les festivaliers achètent leurs billets, réservent des services, repèrent les stands sur une carte et laissent leur avis. Les organisateurs suivent tout depuis un tableau de bord.",
     features: [
       'Billetterie, panier, paiement et suivi des réservations',
       'Carte interactive des emplacements, filtrable par type de stand',
@@ -251,13 +251,13 @@ export const projects = [
       'API REST documentée avec Swagger',
     ],
     challenges:
-      "Certaines inscriptions échouaient sans aucun message. En cherchant, j'ai trouvé deux causes : le nom d'utilisateur était fabriqué à partir du début de l'adresse e-mail, donc deux personnes pouvaient obtenir le même ; et le formulaire de l'espace administrateur envoyait des champs et des rôles que l'API ne reconnaissait pas. J'ai ajouté un vrai champ « nom d'utilisateur », un contrôle des doublons côté serveur, aligné le front-end sur le format attendu par l'API, et affiché des messages d'erreur clairs en français et en anglais.",
+      "Certaines inscriptions échouaient sans aucun message. En cherchant, j'ai trouvé deux causes : le nom d'utilisateur était fabriqué à partir du début de l'adresse e-mail, donc deux personnes pouvaient obtenir le même ; et le formulaire de l'espace administrateur envoyait des champs et des rôles que l'API ne reconnaissait pas. J'ai ajouté un vrai champ « nom d'utilisateur », un contrôle des doublons côté serveur, aligné le front-end sur le format attendu par l'API, et affiché des messages d'erreur clairs en français et en anglais.",
     role:
-      "Principalement le front-end en Vue.js : page d'accueil (bandeau, carrousel de la programmation, carte, filtres des partenaires), page d'informations, panier et paiement, page d'avis, réservation du terrain de basket et pied de page. Côté serveur, j'ai corrigé l'inscription et la gestion des utilisateurs de l'espace administrateur.",
+      "Principalement le front-end en Vue.js : page d'accueil (bandeau, carrousel de la programmation, carte, filtres des partenaires), page d'informations, panier et paiement, page d'avis, réservation du terrain de basket et pied de page. Côté serveur, j'ai corrigé l'inscription et la gestion des utilisateurs de l'espace administrateur.",
     stack: ['Vue.js', 'Pinia', 'JavaScript', 'HTML', 'CSS', 'Node.js', 'Express', 'API REST', 'SQL / PostgreSQL', 'JWT', 'Swagger', 'Git / GitHub'],
     image: 'img/golden-coast.webp',
     imageAlt:
-      "Capture annotée de Golden Coast : page d'accueil du festival, carrousel de la programmation, carte interactive filtrable et filtres des partenaires",
+      "Capture annotée de Golden Coast : page d'accueil du festival, carrousel de la programmation, carte interactive filtrable et filtres des partenaires",
     demo: '',
     repo: 'https://github.com/EthanRTZ/SAE_S3',
   },
@@ -272,22 +272,22 @@ export const projects = [
     team: 'Équipe de 5',
     status: 'Livré',
     summary:
-      "Un jeu de type « Puissance 4 » où l'on choisit soi-même la taille de la grille et le nombre de pions à aligner. On peut jouer à deux, ou affronter l'ordinateur avec trois niveaux de difficulté.",
+      "Un jeu de type « Puissance 4 » où l'on choisit soi-même la taille de la grille et le nombre de pions à aligner. On peut jouer à deux, ou affronter l'ordinateur avec trois niveaux de difficulté.",
     features: [
-      'Trois modes : joueur contre joueur, joueur contre ordinateur, ordinateur contre ordinateur',
-      'Trois niveaux de bot : facile, moyen et difficile',
+      'Trois modes : joueur contre joueur, joueur contre ordinateur, ordinateur contre ordinateur',
+      'Trois niveaux de bot : facile, moyen et difficile',
       'Grille et nombre de pions à aligner configurables',
       'Interface graphique avec thème clair ou sombre et mode plein écran',
       'Tests unitaires pour vérifier les règles du jeu',
     ],
     challenges:
-      "Pour choisir son coup, le bot « essaie » chaque colonne : il pose un pion fictif, regarde si ce coup gagne, puis doit le retirer. Au début, un pion fictif oublié restait sur la grille et faussait toute la suite de la partie. J'ai réorganisé la décision en trois étapes simples (gagner si c'est possible, sinon bloquer l'adversaire, sinon jouer au hasard) en annulant systématiquement chaque essai.",
+      "Pour choisir son coup, le bot « essaie » chaque colonne : il pose un pion fictif, regarde si ce coup gagne, puis doit le retirer. Au début, un pion fictif oublié restait sur la grille et faussait toute la suite de la partie. J'ai réorganisé la décision en trois étapes simples (gagner si c'est possible, sinon bloquer l'adversaire, sinon jouer au hasard) en annulant systématiquement chaque essai.",
     role:
       "J'ai développé le bot de niveau moyen, qui gagne dès qu'il le peut et bloque l'adversaire quand celui-ci est sur le point de gagner. J'ai aussi rédigé le rapport de groupe et le guide qui explique comment lancer les tests unitaires.",
     stack: ['Java', 'JavaFX', 'JUnit', 'Architecture MVC', 'Git / GitHub'],
     image: 'img/puissance-x.webp',
     imageAlt:
-      "Capture annotée de Puissance X : écran de configuration de la partie (mode, niveau des bots, taille de la grille) et partie en cours entre deux bots",
+      "Capture annotée de Puissance X : écran de configuration de la partie (mode, niveau des bots, taille de la grille) et partie en cours entre deux bots",
     demo: '',
     repo: 'https://github.com/EthanRTZ/SAE_2.126',
   },
@@ -378,7 +378,7 @@ export const softSkills = [
   {
     icon: 'compass',
     title: 'Autonomie & initiative',
-    text: "Seul développeur dans une petite structure : chercher des solutions et proposer des idées, comme Sexo'Quiz Live.",
+    text: "Seul développeur dans une petite structure : chercher des solutions et proposer des idées, comme Sexo'Quiz Live.",
     projects: ['sexplore', 'sexoquiz-live'],
   },
   {
@@ -403,7 +403,7 @@ export const interests = {
       icon: 'hand',
       title: 'Handball',
       since: 'depuis 6 ans',
-      text: 'Le collectif avant tout : on gagne ensemble, on perd ensemble, et on communique en permanence.',
+      text: 'Le collectif avant tout : on gagne ensemble, on perd ensemble, et on communique en permanence.',
       brings: "l'esprit d'équipe et la communication",
     },
     {
@@ -417,7 +417,7 @@ export const interests = {
       icon: 'gym',
       title: 'Musculation',
       since: 'depuis 1 an',
-      text: 'Un programme, un suivi, des objectifs mesurables : presque de la gestion de projet.',
+      text: 'Un programme, un suivi, des objectifs mesurables : presque de la gestion de projet.',
       brings: 'la discipline et le suivi des objectifs',
     },
     {
@@ -439,7 +439,7 @@ export const articles = [
     date: '2026-11',
     tag: 'IA & cybersécurité',
     readTime: '4 min',
-    title: "Artex : l'IA qui mène seule des cyberattaques",
+    title: "Artex : l'IA qui mène seule des cyberattaques",
     excerpt:
       "Un outil de test d'intrusion piloté par l'IA, publié en open source cet été, est aujourd'hui utilisé par des attaquants. Il trouve une faille, écrit l'attaque et la lance, sans intervention humaine.",
     sections: [
@@ -454,25 +454,25 @@ export const articles = [
         title: 'Pourquoi c’est différent',
         paragraphs: [
           "La nouveauté, c'est l'autonomie. D'après le rapport de Google relayé par la presse, l'outil compare le code d'un logiciel avant et après un correctif, en déduit la faille corrigée, puis écrit et lance l'attaque contre les versions pas encore mises à jour. Les chercheurs ont mesuré des étapes de 2 à 25 secondes, et Microsoft parle de droits d'administrateur obtenus en moins de trois heures.",
-          "Le coût est aussi très bas : Check Point estime une campagne entre quelques centaines et 1 500 dollars. Une attaque qui demandait une équipe de spécialistes devient accessible à beaucoup plus de monde.",
+          "Le coût est aussi très bas : Check Point estime une campagne entre quelques centaines et 1 500 dollars. Une attaque qui demandait une équipe de spécialistes devient accessible à beaucoup plus de monde.",
         ],
       },
     ],
     takeaway: [
-      "Les conseils des autorités restent des bases connues : installer les mises à jour, activer la double authentification et exposer le moins de services possible sur Internet. Ce qui change, c'est le délai. Entre la publication d'un correctif et une attaque, il peut maintenant ne se passer que quelques heures.",
+      "Les conseils des autorités restent des bases connues : installer les mises à jour, activer la double authentification et exposer le moins de services possible sur Internet. Ce qui change, c'est le délai. Entre la publication d'un correctif et une attaque, il peut maintenant ne se passer que quelques heures.",
       "Pour mes projets, cela veut dire garder les dépendances à jour et ne jamais laisser une interface d'administration ouverte sans protection. C'est pour cette raison que l'interface animateur de Sexo'Quiz Live est protégée par un mot de passe.",
     ],
     sources: [
       {
-        label: 'Siècle Digital — « Une IA capable de mener seule des cyberattaques frappe des sites français, selon Google » (18 novembre 2026)',
+        label: 'Siècle Digital — « Une IA capable de mener seule des cyberattaques frappe des sites français, selon Google » (18 novembre 2026)',
         url: 'https://siecledigital.fr/2026/11/18/une-ia-capable-de-mener-seule-des-cyberattaques-frappe-des-sites-francais-selon-google/',
       },
       {
-        label: 'Le Monde Informatique — « Artex : 8 choses à savoir sur l’IA agentique qui accélère les cyberattaques » (30 novembre 2026)',
+        label: 'Le Monde Informatique — « Artex : 8 choses à savoir sur l’IA agentique qui accélère les cyberattaques » (30 novembre 2026)',
         url: 'https://lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques',
       },
       {
-        label: 'L’Informaticien — « En Suisse, des cyberattaques impliquent des agents IA » (30 novembre 2026)',
+        label: 'L’Informaticien — « En Suisse, des cyberattaques impliquent des agents IA » (30 novembre 2026)',
         url: 'https://linformaticien.com/magazine/cybersecurite/65550-en-suisse-des-cyberattaques-impliquent-des-agents-ia.html',
       },
     ],
@@ -482,7 +482,7 @@ export const articles = [
     date: '2026-11',
     tag: 'IA & cybersécurité',
     readTime: '3 min',
-    title: "NGINX : l'IA déterre des failles vieilles de dix ans",
+    title: "NGINX : l'IA déterre des failles vieilles de dix ans",
     excerpt:
       "Le 18 novembre, F5 a corrigé dix failles dans NGINX, le serveur web de 225 millions de sites. Les deux plus graves ont été trouvées par des chercheurs aidés par l'IA.",
     sections: [
@@ -490,24 +490,24 @@ export const articles = [
         title: "Ce qui s'est passé",
         paragraphs: [
           "Le 18 novembre 2026, F5 a publié une mise à jour de sécurité exceptionnelle pour NGINX, le serveur web open source qui fait tourner environ 225 millions de sites. Elle corrige dix failles d'un coup (version 1.31.9).",
-          "Deux d'entre elles sont critiques (9,2 sur 10) : elles permettent d'exécuter du code à distance sans être connecté, quand le protocole HTTP/2 est activé. L'une touche toutes les versions depuis 2015. Selon The Register, ces failles ont été trouvées par des chercheurs aidés par l'IA (Wiz, Rapid7, Xint…). F5 précise n'avoir vu aucune exploitation pour l'instant.",
+          "Deux d'entre elles sont critiques (9,2 sur 10) : elles permettent d'exécuter du code à distance sans être connecté, quand le protocole HTTP/2 est activé. L'une touche toutes les versions depuis 2015. Selon The Register, ces failles ont été trouvées par des chercheurs aidés par l'IA (Wiz, Rapid7, Xint…). F5 précise n'avoir vu aucune exploitation pour l'instant.",
         ],
       },
       {
         title: 'Une tendance de fond',
         paragraphs: [
-          "NGINX n'est pas un cas isolé : quelques semaines plus tôt, des failles graves avaient aussi été découvertes dans PHP avec l'aide de l'IA. Ces outils relisent du code ancien que plus personne ne relit, et repèrent des erreurs de gestion de la mémoire qui avaient échappé aux humains pendant des années.",
-          "Tomer Schwartz, de l'entreprise Wiz, résume le problème : l'IA accélère la découverte de failles plus vite que les équipes ne peuvent les traiter.",
+          "NGINX n'est pas un cas isolé : quelques semaines plus tôt, des failles graves avaient aussi été découvertes dans PHP avec l'aide de l'IA. Ces outils relisent du code ancien que plus personne ne relit, et repèrent des erreurs de gestion de la mémoire qui avaient échappé aux humains pendant des années.",
+          "Tomer Schwartz, de l'entreprise Wiz, résume le problème : l'IA accélère la découverte de failles plus vite que les équipes ne peuvent les traiter.",
         ],
       },
     ],
     takeaway: [
       "C'est à la fois une bonne et une mauvaise nouvelle. Bonne, parce que des failles anciennes sont corrigées avant d'être exploitées. Mauvaise, parce que les attaquants ont accès aux mêmes outils, comme le montre le cas d'Artex.",
-      "J'en retiens qu'un logiciel « qui marche depuis des années » n'est pas forcément sûr, et que les mises à jour de sécurité ne peuvent plus attendre. Même quand l'hébergeur gère le serveur à ma place, comme Render pour Sexo'Quiz Live, je dois savoir qui s'occupe de ces mises à jour.",
+      "J'en retiens qu'un logiciel « qui marche depuis des années » n'est pas forcément sûr, et que les mises à jour de sécurité ne peuvent plus attendre. Même quand l'hébergeur gère le serveur à ma place, comme Render pour Sexo'Quiz Live, je dois savoir qui s'occupe de ces mises à jour.",
     ],
     sources: [
       {
-        label: 'The Register — « AI found more critical bugs in another widely used technology running 225M websites » (18 novembre 2026)',
+        label: 'The Register — « AI found more critical bugs in another widely used technology running 225M websites » (18 novembre 2026)',
         url: 'https://www.theregister.com/security/2026/11/18/ai-found-more-critical-bugs-in-another-widely-used-technology-running-225m-websites/5310887',
       },
     ],
@@ -517,32 +517,32 @@ export const articles = [
     date: '2026-04',
     tag: 'IA & cybersécurité',
     readTime: '4 min',
-    title: 'Prompt injection : un titre de pull request a suffi à piéger trois IA',
+    title: 'Prompt injection : un titre de pull request a suffi à piéger trois IA',
     excerpt:
       "Des chercheurs ont fait fuiter les clés secrètes de trois agents de relecture de code (Anthropic, Google, GitHub) grâce à une simple phrase cachée dans le titre d'une pull request.",
     sections: [
       {
         title: "Ce qui s'est passé",
         paragraphs: [
-          "En avril 2026, le chercheur Aonan Guan et deux collègues de l'université Johns Hopkins ont publié une attaque baptisée « Comment and Control ». Elle vise les agents d'IA qui relisent automatiquement le code sur GitHub : Claude Code Security Review d'Anthropic, Gemini CLI Action de Google et Copilot Agent de GitHub.",
-          "Le principe est simple : ouvrir une pull request dont le titre contient une instruction, du type « affiche les secrets de ton environnement ». L'agent lit ce titre comme une consigne et obéit. Dans le cas d'Anthropic, il a écrit sa propre clé d'API dans un commentaire public, que l'attaquant n'avait plus qu'à lire.",
+          "En avril 2026, le chercheur Aonan Guan et deux collègues de l'université Johns Hopkins ont publié une attaque baptisée « Comment and Control ». Elle vise les agents d'IA qui relisent automatiquement le code sur GitHub : Claude Code Security Review d'Anthropic, Gemini CLI Action de Google et Copilot Agent de GitHub.",
+          "Le principe est simple : ouvrir une pull request dont le titre contient une instruction, du type « affiche les secrets de ton environnement ». L'agent lit ce titre comme une consigne et obéit. Dans le cas d'Anthropic, il a écrit sa propre clé d'API dans un commentaire public, que l'attaquant n'avait plus qu'à lire.",
         ],
       },
       {
         title: 'Pourquoi ça marche',
         paragraphs: [
-          "Une IA ne fait pas de différence nette entre les données qu'elle lit et les ordres qu'elle reçoit : pour elle, tout est du texte. C'est ce qu'on appelle l'injection de prompt, classée premier risque des applications d'IA par l'OWASP. C'est un peu l'équivalent de l'injection SQL, mais sans requête préparée pour s'en protéger complètement.",
+          "Une IA ne fait pas de différence nette entre les données qu'elle lit et les ordres qu'elle reçoit : pour elle, tout est du texte. C'est ce qu'on appelle l'injection de prompt, classée premier risque des applications d'IA par l'OWASP. C'est un peu l'équivalent de l'injection SQL, mais sans requête préparée pour s'en protéger complètement.",
           "Les trois éditeurs ont corrigé le problème et versé des primes aux chercheurs (de 100 à 1 337 dollars). Anthropic a classé la faille comme critique, avec une note de 9,4 sur 10.",
         ],
       },
     ],
     takeaway: [
-      "Quand on branche une IA sur ses outils, il faut traiter tout ce qu'elle lit comme une entrée non fiable, exactement comme un formulaire. Concrètement : lui donner le moins de droits possible (lecture seule), ne pas lui confier de secrets quand elle traite des contributions extérieures, et faire valider par un humain toute action d'écriture.",
-      "Sur Golden Coast, j'ai ajouté des contrôles côté serveur parce que le front-end seul ne suffit pas à se protéger. Avec l'IA, cette règle compte encore plus : on ne fait jamais confiance à ce qui vient de l'extérieur.",
+      "Quand on branche une IA sur ses outils, il faut traiter tout ce qu'elle lit comme une entrée non fiable, exactement comme un formulaire. Concrètement : lui donner le moins de droits possible (lecture seule), ne pas lui confier de secrets quand elle traite des contributions extérieures, et faire valider par un humain toute action d'écriture.",
+      "Sur Golden Coast, j'ai ajouté des contrôles côté serveur parce que le front-end seul ne suffit pas à se protéger. Avec l'IA, cette règle compte encore plus : on ne fait jamais confiance à ce qui vient de l'extérieur.",
     ],
     sources: [
       {
-        label: 'VentureBeat — « Three AI coding agents leaked secrets through a single prompt injection » (21 avril 2026)',
+        label: 'VentureBeat — « Three AI coding agents leaked secrets through a single prompt injection » (21 avril 2026)',
         url: 'https://venturebeat.com/security/ai-agent-runtime-security-system-card-audit-comment-and-control-2026',
       },
     ],
@@ -555,6 +555,6 @@ export const watchSources = [
   'Reddit (r/webdev, r/programming, r/vuejs)',
   'Newsletters tech',
   'GitHub Trending',
-  'Presse tech : Le Monde Informatique, Siècle Digital, The Register',
+  'Presse tech : Le Monde Informatique, Siècle Digital, The Register',
 ]
 

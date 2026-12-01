@@ -92,7 +92,7 @@ const icons = {
         </div>
         <p class="filter__status" aria-live="polite">
           <template v-if="counts">
-            <strong>{{ selectedProject.title }}</strong> : {{ counts.tech }} compétences techniques et
+            <strong>{{ selectedProject.title }}</strong> : {{ counts.tech }} compétences techniques et
             {{ counts.soft }} transversales mobilisées.
             <RouterLink :to="`/projets/${selectedProject.id}`">Voir le projet →</RouterLink>
           </template>

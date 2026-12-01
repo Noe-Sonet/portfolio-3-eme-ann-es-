@@ -30,7 +30,7 @@ const icons = {
             </h2>
             <p class="hobby__text">{{ h.text }}</p>
             <p class="hobby__brings">
-              <span class="hobby__label">Ce que ça m'apporte :</span> <strong>{{ h.brings }}</strong>
+              <span class="hobby__label">Ce que ça m'apporte :</span> <strong>{{ h.brings }}</strong>
             </p>
           </div>
         </li>

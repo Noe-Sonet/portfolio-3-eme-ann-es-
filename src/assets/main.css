@@ -92,6 +92,13 @@ a {
 a:hover {
   text-decoration: underline;
 }
+/* Liens dans le texte : toujours soulignés pour être repérables (§6.2).
+   Les boutons, le menu et les cartes cliquables restent sans soulignement. */
+main p a:not(.btn),
+main li > a:not([class]) {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
 
 :focus-visible {
   outline: 2px solid var(--sun);

@@ -289,6 +289,10 @@ const shown = computed(() => target.value ?? null)
 /* Petits écrans : étiquettes masquées (la liste des destinations
    sous le système prend le relais) */
 @media (max-width: 640px) {
+  .sun__label {
+    font-size: 0.5rem;
+    letter-spacing: 0;
+  }
   .planet__label {
     display: none;
   }

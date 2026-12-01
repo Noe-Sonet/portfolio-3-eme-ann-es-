@@ -149,7 +149,7 @@ async function submit() {
 
           <p class="form__legal">
             <span aria-hidden="true">*</span> Champs obligatoires. Vos données transitent par le service
-            Formspree et servent uniquement à vous répondre : elles ne sont ni revendues ni utilisées à d'autres fins.
+            Formspree et servent uniquement à vous répondre : elles ne sont ni revendues ni utilisées à d'autres fins.
           </p>
 
           <button class="btn btn--primary form__submit" type="submit" :disabled="state === 'sending'">
@@ -157,7 +157,7 @@ async function submit() {
           </button>
 
           <p class="form__status" role="status" aria-live="polite">
-            <span v-if="state === 'sent'" class="ok">Message envoyé, merci ! Je vous réponds très vite.</span>
+            <span v-if="state === 'sent'" class="ok">Message envoyé, merci ! Je vous réponds très vite.</span>
             <span v-else-if="state === 'error'" class="ko">
               L'envoi a échoué. Écrivez-moi directement à {{ profile.email }}.
             </span>

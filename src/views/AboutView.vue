@@ -25,11 +25,11 @@ const planet = planetById('soleil')
               :alt="about.photoAlt"
               width="400"
               height="500"
-              loading="lazy"
+              fetchpriority="high"
             />
             <div v-else class="photo__ph mono" aria-hidden="true">
               <span>PHOTO</span>
-              <span>4 : 5</span>
+              <span>4 : 5</span>
             </div>
             <figcaption class="mono">Noé Sonet</figcaption>
           </figure>

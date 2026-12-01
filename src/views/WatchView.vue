@@ -37,7 +37,7 @@ function formatDate(iso) {
               <p class="tx__meta mono">
                 <span class="tx__tag">{{ a.tag }}</span>
                 <time :datetime="a.date">{{ formatDate(a.date) }}</time>
-                <span>Lecture : {{ a.readTime }}</span>
+                <span>Lecture : {{ a.readTime }}</span>
               </p>
               <h2 class="tx__title">
                 <RouterLink :to="`/veille/${a.id}`" class="tx__link">{{ a.title }}</RouterLink>

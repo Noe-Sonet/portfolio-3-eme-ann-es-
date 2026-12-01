@@ -24,7 +24,7 @@ function formatDate(iso) {
           <p class="art__meta mono">
             <span class="art__tag">{{ article.tag }}</span>
             <time :datetime="article.date">{{ formatDate(article.date) }}</time>
-            <span>Lecture : {{ article.readTime }}</span>
+            <span>Lecture : {{ article.readTime }}</span>
           </p>
           <h1 class="art__title">{{ article.title }}</h1>
           <p class="art__lead">{{ article.excerpt }}</p>

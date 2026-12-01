@@ -169,6 +169,11 @@ import { exploration } from '../store/exploration.js'
   transform: translateY(-3px);
   background: color-mix(in srgb, var(--c) 8%, var(--panel));
 }
+.dest > .sphere {
+  /* place pour l’anneau et les panneaux de la station */
+  flex-shrink: 0;
+  margin-inline: 22px;
+}
 .dest__txt {
   display: flex;
   flex-direction: column;

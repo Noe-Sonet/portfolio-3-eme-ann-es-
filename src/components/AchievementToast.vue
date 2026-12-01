@@ -33,7 +33,7 @@ import { exploration, dismissToast } from '../store/exploration.js'
   display: flex;
   align-items: flex-start;
   gap: 14px;
-  width: 340px;
+  width: 300px;
   max-width: 100%;
   padding: 14px 14px 14px 16px;
   background: rgba(18, 24, 52, 0.96);

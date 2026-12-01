@@ -41,7 +41,7 @@ export const achievements = {
   signal: { title: 'Signal émis', text: 'Merci pour votre message !' },
   explorateur: {
     title: 'Explorateur du système',
-    text: 'Toutes les planètes visitées. Le CV vous attend à la Base Contact.',
+    text: 'Toutes les planètes visitées. Mon CV est à télécharger sur la page Contact.',
   },
 }
 
@@ -52,7 +52,7 @@ export function unlock(id) {
   save()
   exploration.toast = { id, ...achievements[id] }
   clearTimeout(toastTimer)
-  toastTimer = setTimeout(() => (exploration.toast = null), 5000)
+  toastTimer = setTimeout(() => (exploration.toast = null), 3500)
 }
 
 export function dismissToast() {

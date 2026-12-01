@@ -57,13 +57,13 @@ const others = computed(() => projects.filter((p) => p.id !== route.params.id))
           <section class="pd__block" aria-labelledby="defis">
             <h2 id="defis" class="pd__h2">Défis rencontrés &amp; solutions</h2>
             <p v-if="project.challenges">{{ project.challenges }}</p>
-            <p v-else class="todo">À compléter : un problème concret rencontré et comment tu l'as résolu.</p>
+            <p v-else class="todo">À compléter : un problème concret rencontré et comment tu l'as résolu.</p>
           </section>
 
           <section class="pd__block" aria-labelledby="role">
             <h2 id="role" class="pd__h2">Mon rôle</h2>
             <p v-if="project.role">{{ project.role }}</p>
-            <p v-else class="todo">À compléter : ce que tu as fait personnellement.</p>
+            <p v-else class="todo">À compléter : ce que tu as fait personnellement.</p>
           </section>
 
           <section v-if="soft.length" class="pd__block" aria-labelledby="transv">

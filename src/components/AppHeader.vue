@@ -70,7 +70,7 @@ onBeforeUnmount(() => {
 
         <div class="nav__side">
           <p class="nav__progress mono" :title="`${visitedCount} planètes visitées sur ${totalPlanets}`">
-            <span class="sr-only">Exploration :</span>
+            <span class="sr-only">Exploration :</span>
             <span aria-hidden="true">◉</span> {{ visitedCount }}/{{ totalPlanets }}
           </p>
           <a class="btn btn--primary nav__cv" :href="profile.cv" download>
