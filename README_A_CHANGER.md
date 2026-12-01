@@ -18,10 +18,10 @@ Après une prochaine modification : `npm run build`, copier `dist/` dans un clon
   - NGINX : Tomer Schwartz parle de failles découvertes plus vite que l'infrastructure actuelle ne peut l'absorber, et du travail manuel qui reste après le correctif. Le texte suit maintenant la citation.
 - Fin de l'article sur la prompt injection : la phrase-slogan « on ne fait jamais confiance à ce qui vient de l'extérieur » a été remplacée.
 
-☐ Relis quand même les parties « Ce que j'en retiens » : c'est ton avis, il doit sonner comme toi.
+✅ Les 3 articles ont été réécrits à la première personne, avec ta voix (tes avis, tes réactions, le lien avec tes projets), sans aucun fait ajouté. Passe du skill `humanizer` : pas de tirets, pas de formules toutes faites.
 
-### ☐ 1.3 Vérifier le dépôt Moodle
-`PLAN.md` se contredit (tableau : « lien déposé », liste : « à faire »). Vérifie sur Moodle que `Lien_portfolio_Noe_Sonet.txt` est bien déposé.
+### ✅ 1.3 Dépôt Moodle
+Lien déposé sur Moodle (confirmé par Noé le 1/12).
 
 ---
 
@@ -52,7 +52,7 @@ Après une prochaine modification : `npm run build`, copier `dist/` dans un clon
 
 - ✅ 4.1 `README.md` à jour : « Centres d'intérêt » au lieu de « profil », veille en mini-blog, une page par projet, Formspree, lien du site, hébergement GitHub Pages.
 - ☐ 4.2 Dépôts des SAÉ (`EthanRTZ/SAE_S3`, `EthanRTZ/SAE_2.126`) : README faibles. Si tu as le temps, demande à Ethan au moins un paragraphe de présentation et la commande de lancement.
-- ☐ 4.3 Formspree : fais un envoi de test depuis le site en ligne et clique sur le mail de confirmation, sinon le formulaire ne transmet rien.
+- ✅ 4.3 Formspree : envoi de test fait par Noé.
 
 ---
 

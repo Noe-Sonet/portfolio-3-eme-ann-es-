@@ -21,8 +21,8 @@ Dernière session : 1/12 (jour du rendu) — sections 6 et 9 faites. **Site en l
 
 ### ☐ Reste à faire (Noé)
 - [ ] Relire tous les textes du site (orthographe, « expression correcte » §9.1) — texte dans `src/data/portfolio.js`
-- [x] Reformuler les 3 articles de veille (1/12 : reformulés par Claude + passe du skill `humaniser`, faits inchangés) — **à relire par Noé** et ajuster avec ses mots (§9.1), puis remettre en ligne
-- [ ] Rendu Moodle : déposer le fichier `Lien_portfolio_Noe_Sonet.txt` (dossier `portfolio`, hors dépôt) — lien du site + note : adresse postale retirée du CV car le portfolio est public sur GitHub
+- [x] Articles de veille réécrits à la première personne avec la voix de Noé (1/12, skill `humanizer`, faits vérifiés dans les sources)
+- [x] Rendu Moodle (confirmé par Noé le 1/12) : déposer le fichier `Lien_portfolio_Noe_Sonet.txt` (dossier `portfolio`, hors dépôt) — lien du site + note : adresse postale retirée du CV car le portfolio est public sur GitHub
 - [ ] Après chaque modification : rebuild + remise en ligne (voir « Mettre à jour le site en ligne »)
 - [x] 1/12 soir : revue `README_A_CHANGER.md` traitée par Claude (textes génériques réécrits, citations de la veille vérifiées dans les sources, libellé « Localisation », README à jour). Build prêt, **push vers `noe-sonet.github.io` à faire par Noé** (voir `README_A_CHANGER.md` §1.1)
 
@@ -35,7 +35,7 @@ Après une modification : `npm run build`, puis copier le contenu de `dist/` dan
 - CV, favicon, images et JS vérifiés en ligne (HTTP 200), pages Accueil et Contact vérifiées dans Chrome
 - README de profil mis à jour avec le lien du portfolio
 - PageSpeed : quota de l'API dépassé, Lighthouse local refusé → Noé teste sur https://pagespeed.web.dev
-- Dépôt du lien sur Moodle : à faire par Noé
+- Dépôt du lien sur Moodle : fait (confirmé par Noé le 1/12)
 
 ## Section 8 — CV ✅
 - CV refait en HTML (`cv-source/cv.html`, même mise en page que l'original) → `public/cv/CV_Noe_Sonet.pdf`, maintenant versionné
