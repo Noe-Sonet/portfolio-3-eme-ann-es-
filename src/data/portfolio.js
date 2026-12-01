@@ -16,7 +16,6 @@ export const profile = {
   availability: 'Stage de 14 à 16 semaines · dès le 11 janvier 2027',
   email: 'noe.sonet@edu.univ-fcomte.fr',
   github: 'https://github.com/Noe-Sonet/',
-  linkedin: '', // TODO : URL LinkedIn
   cv: 'cv/CV_Noe_Sonet.pdf',
 }
 

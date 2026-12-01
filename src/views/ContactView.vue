@@ -7,10 +7,9 @@ import { unlock } from '../store/exploration.js'
 
 const planet = planetById('contact')
 
-// TODO : créer un formulaire gratuit sur https://formspree.io et coller
-// l'URL ici (ex. 'https://formspree.io/f/xxxxxxx').
-// Tant que c'est vide, le formulaire ouvre la messagerie du visiteur.
-const FORM_ENDPOINT = ''
+// Formulaire Formspree : les messages arrivent dans la boîte mail de Noé.
+// Si ce champ est vidé, le formulaire ouvre la messagerie du visiteur.
+const FORM_ENDPOINT = 'https://formspree.io/f/xljbqedv'
 
 const form = reactive({ name: '', email: '', company: '', message: '' })
 const errors = reactive({})
@@ -84,12 +83,6 @@ async function submit() {
                 github.com/Noe-Sonet<span class="sr-only"> (nouvel onglet)</span>
               </a>
             </li>
-            <li v-if="profile.linkedin">
-              <span class="mono">LinkedIn</span>
-              <a :href="profile.linkedin" target="_blank" rel="noopener">
-                Mon profil<span class="sr-only"> (nouvel onglet)</span>
-              </a>
-            </li>
             <li>
               <span class="mono">Secteur</span>
               <span>{{ profile.location }}</span>
@@ -155,16 +148,16 @@ async function submit() {
           </div>
 
           <p class="form__legal">
-            <span aria-hidden="true">*</span> Champs obligatoires. Vos données servent uniquement à vous
-            répondre : elles ne sont ni stockées ni partagées.
+            <span aria-hidden="true">*</span> Champs obligatoires. Vos données transitent par le service
+            Formspree et servent uniquement à vous répondre : elles ne sont ni revendues ni utilisées à d'autres fins.
           </p>
 
           <button class="btn btn--primary form__submit" type="submit" :disabled="state === 'sending'">
-            {{ state === 'sending' ? 'Transmission…' : 'Envoyer le signal' }}
+            {{ state === 'sending' ? 'Envoi en cours…' : 'Envoyer le message' }}
           </button>
 
           <p class="form__status" role="status" aria-live="polite">
-            <span v-if="state === 'sent'" class="ok">Signal envoyé, merci ! Je vous réponds très vite.</span>
+            <span v-if="state === 'sent'" class="ok">Message envoyé, merci ! Je vous réponds très vite.</span>
             <span v-else-if="state === 'error'" class="ko">
               L'envoi a échoué. Écrivez-moi directement à {{ profile.email }}.
             </span>
